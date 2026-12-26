@@ -1,0 +1,552 @@
+{
+ "Campion1996": {
+  "query": "Structural properties and classification of kinematic and dynamic models of wheeled mobile robots",
+  "items": [
+   {
+    "doi": "10.1109/robot.1993.292023",
+    "type": "proceedings-article",
+    "title": "Structural properties and classification of kinematic and dynamic models of wheeled mobile robots",
+    "container": "[1993] Proceedings IEEE International Conference on Robotics and Automation",
+    "authors": [
+     "Campion G.",
+     "Bastin G.",
+     "D'Andrea-Novel B."
+    ],
+    "year": null,
+    "volume": null,
+    "issue": null,
+    "page": "462-469",
+    "publisher": "IEEE Comput. Soc. Press",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/70.481750",
+    "type": "journal-article",
+    "title": "Structural properties and classification of kinematic and dynamic models of wheeled mobile robots",
+    "container": "IEEE Transactions on Robotics and Automation",
+    "authors": [
+     "Campion G.",
+     "Bastin G.",
+     "Dandrea-Novel B."
+    ],
+    "year": 1996,
+    "volume": "12",
+    "issue": "1",
+    "page": "47-62",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "isbn": null
+   },
+   {
+    "doi": "10.1017/s0263574708004165",
+    "type": "journal-article",
+    "title": "Kinematic models and isotropy analysis of wheeled mobile robots",
+    "container": "Robotica",
+    "authors": [
+     "Gracia Luis",
+     "Tornero Josep"
+    ],
+    "year": 2008,
+    "volume": "26",
+    "issue": "5",
+    "page": "587-599",
+    "publisher": "Cambridge University Press (CUP)",
+    "isbn": null
+   }
+  ]
+ },
+ "Siegwart2011": {
+  "query": "Introduction to Autonomous Mobile Robots Siegwart Nourbakhsh Scaramuzza",
+  "items": [
+   {
+    "doi": "10.1017/s0263574705221628",
+    "type": "journal-article",
+    "title": "<b>INTRODUCTION TO AUTONOMOUS MOBILE ROBOTS</b>, by Roland Siegwart and Illah R. Nourbakhsh, MIT Press, 2004, xiii+321 pp., ISBN 0-262-19502-X. (Hardback, £27.95)",
+    "container": "Robotica",
+    "authors": [
+     "Gilmartin M. J."
+    ],
+    "year": 2005,
+    "volume": "23",
+    "issue": "2",
+    "page": "271-272",
+    "publisher": "Cambridge University Press (CUP)",
+    "isbn": null
+   },
+   {
+    "doi": "10.1017/s0269888905210354",
+    "type": "journal-article",
+    "title": "<b>Introduction to Autonomous Mobile Robots</b>\n                    by Roland Siegwart and Illah R. Nourbakhsh, MIT Press, 321 pp., $50.00, ISBN 0-262-19502",
+    "container": "The Knowledge Engineering Review",
+    "authors": [
+     "Parsons Simon"
+    ],
+    "year": 2004,
+    "volume": "19",
+    "issue": "4",
+    "page": "379-380",
+    "publisher": "Maximum Academic Press",
+    "isbn": null
+   },
+   {
+    "doi": "10.1007/978-1-4615-6317-4_1",
+    "type": "book-chapter",
+    "title": "Introduction",
+    "container": "Interleaving Planning and Execution for Autonomous Robots",
+    "authors": [
+     "Nourbakhsh Illah Reza"
+    ],
+    "year": 1997,
+    "volume": null,
+    "issue": null,
+    "page": "1-8",
+    "publisher": "Springer US",
+    "isbn": [
+     "9781461379003",
+     "9781461563174"
+    ]
+   }
+  ]
+ },
+ "Connette2008": {
+  "query": "Control of an pseudo-omnidirectional, non-holonomic, mobile robot based on an ICM representation in spherical coordinates",
+  "items": [
+   {
+    "doi": "10.1109/cdc.2008.4738958",
+    "type": "proceedings-article",
+    "title": "Control of an pseudo-omnidirectional, non-holonomic, mobile robot based on an ICM representation in spherical coordinates",
+    "container": "2008 47th IEEE Conference on Decision and Control",
+    "authors": [
+     "Connette Christian P.",
+     "Pott Andreas",
+     "Hagele Martin",
+     "Verl Alexander"
+    ],
+    "year": 2008,
+    "volume": null,
+    "issue": null,
+    "page": "4976-4983",
+    "publisher": "IEEE",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/urai.2015.7358936",
+    "type": "proceedings-article",
+    "title": "Featureless omnidirectional vision-based control of non-holonomic mobile robot",
+    "container": "2015 12th International Conference on Ubiquitous Robots and Ambient Intelligence (URAI)",
+    "authors": [
+     "Alj Youssef",
+     "Caron Guillaume"
+    ],
+    "year": 2015,
+    "volume": null,
+    "issue": null,
+    "page": "95-100",
+    "publisher": "IEEE",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/icmech.2015.7083985",
+    "type": "proceedings-article",
+    "title": "Passivity-based model free control of an omnidirectional mobile robot",
+    "container": "2015 IEEE International Conference on Mechatronics (ICM)",
+    "authors": [
+     "Ren Chao",
+     "Ma Shugen"
+    ],
+    "year": 2015,
+    "volume": null,
+    "issue": null,
+    "page": "262-267",
+    "publisher": "IEEE",
+    "isbn": null
+   }
+  ]
+ },
+ "Kanayama1990": {
+  "query": "A stable tracking control method for an autonomous mobile robot",
+  "items": [
+   {
+    "doi": "10.1109/robot.1990.126006",
+    "type": "proceedings-article",
+    "title": "A stable tracking control method for an autonomous mobile robot",
+    "container": "Proceedings., IEEE International Conference on Robotics and Automation",
+    "authors": [
+     "Kanayama Y.",
+     "Kimura Y.",
+     "Miyazaki F.",
+     "Noguchi T."
+    ],
+    "year": null,
+    "volume": null,
+    "issue": null,
+    "page": "384-389",
+    "publisher": "IEEE Comput. Soc. Press",
+    "isbn": null
+   },
+   {
+    "doi": "10.4028/www.scientific.net/amm.79.264",
+    "type": "journal-article",
+    "title": "A Stable Tracking Control Method for an Autonomous Welding Mobile Robot",
+    "container": "Applied Mechanics and Materials",
+    "authors": [
+     "Wang Yan Qing",
+     "Ye Yan Hui",
+     "Zhang Hua"
+    ],
+    "year": 2011,
+    "volume": "79",
+    "issue": null,
+    "page": "264-269",
+    "publisher": "Trans Tech Publications, Ltd.",
+    "isbn": null
+   },
+   {
+    "doi": "10.1017/s0263574700016076",
+    "type": "journal-article",
+    "title": "A fast tracking error control method for an autonomous mobile robot",
+    "container": "Robotica",
+    "authors": [
+     "Lee S.S.",
+     "Williams J.H."
+    ],
+    "year": 1993,
+    "volume": "11",
+    "issue": "3",
+    "page": "209-215",
+    "publisher": "Cambridge University Press (CUP)",
+    "isbn": null
+   }
+  ]
+ },
+ "Falcone2007": {
+  "query": "Predictive Active Steering Control for Autonomous Vehicle Systems",
+  "items": [
+   {
+    "doi": "10.1109/tcst.2007.894653",
+    "type": "journal-article",
+    "title": "Predictive Active Steering Control for Autonomous Vehicle Systems",
+    "container": "IEEE Transactions on Control Systems Technology",
+    "authors": [
+     "Falcone Paolo",
+     "Borrelli Francesco",
+     "Asgari Jahan",
+     "Tseng Hongtei Eric",
+     "Hrovat Davor"
+    ],
+    "year": 2007,
+    "volume": "15",
+    "issue": "3",
+    "page": "566-580",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/ccdc.2016.7531548",
+    "type": "proceedings-article",
+    "title": "Active steering of autonomous vehicle using model predictive control with Legendre function",
+    "container": "2016 Chinese Control and Decision Conference (CCDC)",
+    "authors": [
+     "Yin Guodong",
+     "Wang Zhenyu",
+     "Jin XianJian"
+    ],
+    "year": 2016,
+    "volume": null,
+    "issue": null,
+    "page": "3277-3281",
+    "publisher": "IEEE",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/cdc.2013.6760795",
+    "type": "proceedings-article",
+    "title": "Multilevel approximate model predictive control and its application to autonomous vehicle active steering",
+    "container": "52nd IEEE Conference on Decision and Control",
+    "authors": [
+     "Seung-Hi Lee ",
+     "Chung Choo Chung "
+    ],
+    "year": 2013,
+    "volume": null,
+    "issue": null,
+    "page": "5746-5751",
+    "publisher": "IEEE",
+    "isbn": null
+   }
+  ]
+ },
+ "Rawlings2017": {
+  "query": "Model Predictive Control: Theory, Computation, and Design Rawlings Mayne Diehl",
+  "items": [
+   {
+    "doi": "10.1016/s0005-1098(00)00173-4",
+    "type": "journal-article",
+    "title": "Correction to “Constrained model predictive control: stability and optimality”",
+    "container": "Automatica",
+    "authors": [
+     "Mayne D.Q",
+     "Rawlings J.B"
+    ],
+    "year": 2001,
+    "volume": "37",
+    "issue": "3",
+    "page": "483",
+    "publisher": "Elsevier BV",
+    "isbn": null
+   },
+   {
+    "doi": "10.1016/s0005-1098(99)00214-9",
+    "type": "journal-article",
+    "title": "Constrained model predictive control: Stability and optimality",
+    "container": "Automatica",
+    "authors": [
+     "Mayne D.Q.",
+     "Rawlings J.B.",
+     "Rao C.V.",
+     "Scokaert P.O.M."
+    ],
+    "year": 2000,
+    "volume": "36",
+    "issue": "6",
+    "page": "789-814",
+    "publisher": "Elsevier BV",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/9.751369",
+    "type": "journal-article",
+    "title": "Suboptimal model predictive control (feasibility implies stability)",
+    "container": "IEEE Transactions on Automatic Control",
+    "authors": [
+     "Scokaert P.O.M.",
+     "Mayne D.Q.",
+     "Rawlings J.B."
+    ],
+    "year": 1999,
+    "volume": "44",
+    "issue": "3",
+    "page": "648-654",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "isbn": null
+   }
+  ]
+ },
+ "Han2009": {
+  "query": "From PID to Active Disturbance Rejection Control",
+  "items": [
+   {
+    "doi": "10.1109/tie.2008.2011621",
+    "type": "journal-article",
+    "title": "From PID to Active Disturbance Rejection Control",
+    "container": "IEEE Transactions on Industrial Electronics",
+    "authors": [
+     "Han Jingqing"
+    ],
+    "year": 2009,
+    "volume": "56",
+    "issue": "3",
+    "page": "900-906",
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/ccdc.2017.7978967",
+    "type": "proceedings-article",
+    "title": "Fractional-order PID and active disturbance rejection control for active power filter",
+    "container": "2017 29th Chinese Control And Decision Conference (CCDC)",
+    "authors": [
+     "Liu Nixuan",
+     "Fei Juntao"
+    ],
+    "year": 2017,
+    "volume": null,
+    "issue": null,
+    "page": "2678-2683",
+    "publisher": "IEEE",
+    "isbn": null
+   },
+   {
+    "doi": "10.1007/978-3-031-72687-3_3",
+    "type": "book-chapter",
+    "title": "Linear Active Disturbance Rejection Control",
+    "container": "Control Engineering",
+    "authors": [
+     "Herbst Gernot",
+     "Madonski Rafal"
+    ],
+    "year": 2025,
+    "volume": null,
+    "issue": null,
+    "page": "29-44",
+    "publisher": "Springer Nature Switzerland",
+    "isbn": [
+     "9783031726866",
+     "9783031726873"
+    ]
+   }
+  ]
+ },
+ "Gao2003": {
+  "query": "Scaling and bandwidth-parameterization based controller tuning",
+  "items": [
+   {
+    "doi": "10.1109/acc.2003.1242516",
+    "type": "proceedings-article",
+    "title": "Scaling and bandwidth-parameterization based controller tuning",
+    "container": "Proceedings of the 2003 American Control Conference, 2003.",
+    "authors": [
+     "Zhiqiang Gao "
+    ],
+    "year": null,
+    "volume": "6",
+    "issue": null,
+    "page": "4989-4996",
+    "publisher": "IEEE",
+    "isbn": null
+   },
+   {
+    "doi": "10.2139/ssrn.5958877",
+    "type": "posted-content",
+    "title": "Bandwidth tuning of an ESO-based inner-loop PI controller for autonomous vehicles",
+    "container": "",
+    "authors": [
+     "Shi Wendian",
+     "Yang Gang",
+     "Du Shaodi",
+     "Lu Lu"
+    ],
+    "year": 2025,
+    "volume": null,
+    "issue": null,
+    "page": null,
+    "publisher": "Elsevier BV",
+    "isbn": null
+   },
+   {
+    "doi": "10.1109/ccece.1993.332366",
+    "type": "proceedings-article",
+    "title": "On-line controller tuning using the Q-parameterization",
+    "container": "Proceedings of Canadian Conference on Electrical and Computer Engineering",
+    "authors": [
+     "Lynch A.",
+     "Salcudean S.E."
+    ],
+    "year": null,
+    "volume": null,
+    "issue": null,
+    "page": "596-599",
+    "publisher": "IEEE",
+    "isbn": null
+   }
+  ]
+ },
+ "Rajamani2012": {
+  "query": "Vehicle Dynamics and Control Rajamani",
+  "items": [
+   {
+    "doi": "10.1007/978-1-4614-1433-9_4",
+    "type": "book-chapter",
+    "title": "Longitudinal Vehicle Dynamics",
+    "container": "Mechanical Engineering Series",
+    "authors": [
+     "Rajamani Rajesh"
+    ],
+    "year": 2012,
+    "volume": null,
+    "issue": null,
+    "page": "87-111",
+    "publisher": "Springer US",
+    "isbn": [
+     "9781461414322",
+     "9781461414339"
+    ]
+   },
+   {
+    "doi": "10.1007/978-1-4614-1433-9_2",
+    "type": "book-chapter",
+    "title": "Lateral Vehicle Dynamics",
+    "container": "Mechanical Engineering Series",
+    "authors": [
+     "Rajamani Rajesh"
+    ],
+    "year": 2012,
+    "volume": null,
+    "issue": null,
+    "page": "15-46",
+    "publisher": "Springer US",
+    "isbn": [
+     "9781461414322",
+     "9781461414339"
+    ]
+   },
+   {
+    "doi": "10.1007/978-1-4614-1433-9_7",
+    "type": "book-chapter",
+    "title": "Longitudinal Control for Vehicle Platoons",
+    "container": "Mechanical Engineering Series",
+    "authors": [
+     "Rajamani Rajesh"
+    ],
+    "year": 2012,
+    "volume": null,
+    "issue": null,
+    "page": "171-200",
+    "publisher": "Springer US",
+    "isbn": [
+     "9781461414322",
+     "9781461414339"
+    ]
+   }
+  ]
+ },
+ "Skogestad2003": {
+  "query": "Simple analytic rules for model reduction and PID controller tuning",
+  "items": [
+   {
+    "doi": "10.1016/s0959-1524(02)00062-8",
+    "type": "journal-article",
+    "title": "Simple analytic rules for model reduction and PID controller tuning",
+    "container": "Journal of Process Control",
+    "authors": [
+     "Skogestad Sigurd"
+    ],
+    "year": 2003,
+    "volume": "13",
+    "issue": "4",
+    "page": "291-309",
+    "publisher": "Elsevier BV",
+    "isbn": null
+   },
+   {
+    "doi": "10.4173/mic.2004.2.2",
+    "type": "journal-article",
+    "title": "Simple analytic rules for model reduction and PID controller tuning",
+    "container": "Modeling, Identification and Control: A Norwegian Research Bulletin",
+    "authors": [
+     "Skogestad Sigurd"
+    ],
+    "year": 2004,
+    "volume": "25",
+    "issue": "2",
+    "page": "85-120",
+    "publisher": "Norwegian Society of Automatic Control",
+    "isbn": null
+   },
+   {
+    "doi": "10.1016/j.jprocont.2003.09.001",
+    "type": "journal-article",
+    "title": "Corrections and comments from the author on the paper “Simple analytic rules for model reduction and PID controller tuning”, Journal of Process Control 13 (2003) 291–309",
+    "container": "Journal of Process Control",
+    "authors": [
+     "Skogestad Sigurd"
+    ],
+    "year": 2004,
+    "volume": "14",
+    "issue": "4",
+    "page": "465",
+    "publisher": "Elsevier BV",
+    "isbn": null
+   }
+  ]
+ }
+}

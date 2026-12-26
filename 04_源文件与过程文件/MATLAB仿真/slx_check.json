@@ -1,0 +1,38 @@
+{
+  "noisefree_MPC_ESO": {
+    "script_rms": 2.1205780719410257,
+    "script_max": 5.33292716437818,
+    "simulink_rms": 2.1490551348560154,
+    "simulink_max": 5.4848553725695961,
+    "simulink_rms_th": 0.21086901151670279,
+    "simulink_tconv": 0.54,
+    "max_traj_diff_mm": 0.80645988153874681,
+    "max_heading_diff_deg": 0.11753020470090322,
+    "t_script": 3.0080512,
+    "t_simulink": 15.7106105
+  },
+  "nominal_MPC_ESO": {
+    "script_rms": 3.7310537266267878,
+    "script_max": 9.6798413124295237,
+    "simulink_rms": 3.6133548534413378,
+    "simulink_max": 9.60135366841709,
+    "simulink_rms_th": 0.23353391501380691,
+    "simulink_tconv": 0.52,
+    "max_traj_diff_mm": 9.2213102145630472,
+    "max_heading_diff_deg": 0.68109311476705625,
+    "t_script": 2.9428946,
+    "t_simulink": 3.2152478
+  },
+  "nominal_BS": {
+    "script_rms": 3.8857653213328214,
+    "script_max": 11.839867512073,
+    "simulink_rms": 4.0668772869760526,
+    "simulink_max": 10.671015817998038,
+    "simulink_rms_th": 0.23580999279418263,
+    "simulink_tconv": 0.61,
+    "max_traj_diff_mm": 6.4384034575210887,
+    "max_heading_diff_deg": 0.45712210002110182,
+    "t_script": 1.1547694,
+    "t_simulink": 2.0560846
+  }
+}

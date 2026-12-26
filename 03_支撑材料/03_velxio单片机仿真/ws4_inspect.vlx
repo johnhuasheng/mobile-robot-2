@@ -1,0 +1,1175 @@
+{
+ "format": "velxio-project",
+ "version": 1,
+ "exportedAt": "2026-12-09T03:00:00.000Z",
+ "name": "ws4_inspect",
+ "boards": [
+  {
+   "id": "arduino-mega",
+   "boardKind": "arduino-mega",
+   "x": 60,
+   "y": 60,
+   "activeFileGroupId": "group-arduino-mega",
+   "languageMode": "arduino",
+   "serialBaudRate": 0
+  }
+ ],
+ "fileGroups": {
+  "group-arduino-mega": [
+   {
+    "name": "sketch.ino",
+    "content": "// 4WS 巡检机器人下位机固件（Arduino Mega 2560，velxio 仿真）\n// 功能：串口指令解析、4WS 逆运动学（含转角翻转与转向先于驱动联锁）、\n//      编码器 4 倍频测速、继电反馈自整定 + SIMC 整定的转速 PI（等比限幅、条件积分抗饱和）、\n//      超声波测距速度调节、20 Hz 状态回传。\n#include <Servo.h>\n\n// ---------------- 整车参数（与 design_params.json 一致，单位 m、rad） ----------------\nconst float LA = 0.29f, LB = 0.225f, RW = 0.10f;\nconst float VMAX = 1.2f, AMAX = 1.0f, ALMAX = 2.0f;     // 线速度、线加速度、角加速度上限\nconst float STEER_RATE = 3.49f;                         // 转向角速度上限 rad/s（200°/s）\nconst float DLIM = 1.5708f;                             // 舵机行程 ±90°\n// 轮序：1 左前、2 右前、3 左后、4 右后（x 前、y 左）\nconst float WX[4] = {LA, LA, -LA, -LA};\nconst float WY[4] = {LB, -LB, LB, -LB};\n\n// ---------------- 引脚 ----------------\nconst uint8_t PWM_P[4] = {9, 10, 11, 12};\nconst uint8_t IN1[4] = {30, 32, 34, 36};\nconst uint8_t IN2[4] = {31, 33, 35, 37};\nconst uint8_t STBY1 = 38, STBY2 = 39;\nconst uint8_t ENC_A[4] = {2, 3, 18, 19};                // 外部中断 INT4/INT5/INT3/INT2\n// 编码器 B 相：A8–A11（PCINT16–19，端口 K 位 0–3）；超声波 ECHO：A12（PCINT20，位 4）\nconst uint8_t SERVO_P[4] = {22, 23, 24, 25};\nconst uint8_t TRIG = 26;\n\n// ---------------- 编码器 ----------------\nconst float CPR = 11.0f * 30.0f * 4.0f;                 // 11 线 × 30 减速 × 4 倍频\nvolatile long cnt[4] = {0, 0, 0, 0};\nvolatile uint8_t pinkPrev = 0;\nvolatile unsigned long echoUp = 0, echoW = 0;\nvolatile bool echoNew = false;\n\ninline uint8_t aLevel(uint8_t i) { return digitalRead(ENC_A[i]); }\ninline uint8_t bLevel(uint8_t i) { return (PINK >> i) & 1; }\n// A 相跳变：A≠B 记正；B 相跳变：A=B 记正（A 超前 B 为正转）\nvoid encA(uint8_t i) { cnt[i] += (aLevel(i) != bLevel(i)) ? 1 : -1; }\nvoid isrA0() { encA(0); }\nvoid isrA1() { encA(1); }\nvoid isrA2() { encA(2); }\nvoid isrA3() { encA(3); }\nISR(PCINT2_vect) {\n  uint8_t now = PINK, ch = now ^ pinkPrev;\n  pinkPrev = now;\n  for (uint8_t i = 0; i < 4; i++)\n    if (ch & (1 << i)) cnt[i] += (aLevel(i) == ((now >> i) & 1)) ? 1 : -1;\n  if (ch & 0x10) {                                      // ECHO 上升沿记时，下降沿得脉宽\n    if (now & 0x10) echoUp = micros();\n    else { echoW = micros() - echoUp; echoNew = true; }\n  }\n}\n\n// ---------------- 电机与舵机 ----------------\nServo sv[4];\nint8_t pol[4] = {1, 1, 1, 1};                           // 上电辨识得到的转向极性\nvoid drive(uint8_t i, float u) {                        // u ∈ [-255, 255]\n  u *= pol[i];\n  int p = (int)constrain(fabs(u), 0, 255);\n  digitalWrite(IN1[i], u >= 0 ? HIGH : LOW);\n  digitalWrite(IN2[i], u >= 0 ? LOW : HIGH);\n  analogWrite(PWM_P[i], p);\n}\nvoid steer(uint8_t i, float d) { sv[i].write((int)(90.0f + d * 57.2958f + 0.5f)); }\n\n// ---------------- 测速 ----------------\nfloat w[4] = {0, 0, 0, 0};                              // 滤波后轮速 rad/s\nlong cPrev[4] = {0, 0, 0, 0};\nvoid measure(float dt) {\n  long c[4];\n  noInterrupts();\n  for (uint8_t i = 0; i < 4; i++) c[i] = cnt[i];\n  interrupts();\n  for (uint8_t i = 0; i < 4; i++) {\n    float raw = (c[i] - cPrev[i]) * (TWO_PI / CPR) / dt;\n    cPrev[i] = c[i];\n    w[i] += 0.5f * (raw - w[i]);\n  }\n}\n\n// ---------------- 转速 PI（自整定结果） ----------------\nfloat Kp_[4] = {1, 1, 1, 1};                            // rad/s per PWM 的静态增益\nfloat Kc[4] = {8, 8, 8, 8}, Ti[4] = {0.1f, 0.1f, 0.1f, 0.1f}, I_[4] = {0, 0, 0, 0}, u_[4] = {0, 0, 0, 0};\nfloat WLIM = 12.0f;                                     // 轮速上限（辨识后取 min(12, 0.85·ωmax)）\nvoid pi(uint8_t i, float wr, float dt) {\n  float e = wr - w[i];\n  float ff = wr / Kp_[i];\n  float v = ff + Kc[i] * (e + I_[i]);\n  bool sat = fabs(v) > 255.0f;\n  if (!sat || (v > 0) != (e > 0)) I_[i] += e * dt / Ti[i];   // 条件积分抗饱和\n  v = ff + Kc[i] * (e + I_[i]);\n  u_[i] = constrain(v, -255.0f, 255.0f);\n  drive(i, u_[i]);\n}\n\n// ---------------- 上电辨识与继电反馈自整定 ----------------\nfloat tuneKu[4], tuneTu[4], tuneTau[4], tuneL[4];\nvoid tune() {\n  Serial.println(F(\"# 上电辨识：PWM=180 开环，测静态增益与极性\"));\n  for (uint8_t i = 0; i < 4; i++) { pol[i] = 1; I_[i] = 0; }\n  unsigned long t0 = millis(), tl = micros();\n  float acc[4] = {0, 0, 0, 0}; int n = 0;\n  while (millis() - t0 < 900) {\n    if (micros() - tl >= 10000) {\n      float dt = (micros() - tl) * 1e-6f; tl = micros();\n      measure(dt);\n      for (uint8_t i = 0; i < 4; i++) drive(i, 180);\n      if (millis() - t0 > 600) { for (uint8_t i = 0; i < 4; i++) acc[i] += w[i]; n++; }\n    }\n  }\n  for (uint8_t i = 0; i < 4; i++) {\n    float wm = acc[i] / n;\n    pol[i] = wm >= 0 ? 1 : -1;\n    Kp_[i] = fabs(wm) / 180.0f;\n    if (Kp_[i] < 1e-3f) Kp_[i] = 1e-3f;\n  }\n  for (uint8_t i = 0; i < 4; i++) drive(i, 0);\n  delay(400);\n  // 继电反馈（带滞环）：u = ub ± h，围绕设定 w0 振荡\n  Serial.println(F(\"# 继电反馈自整定：h=60 PWM，滞环 eps=0.3 rad/s\"));\n  const float h = 60.0f, eps = 0.3f;\n  float w0[4], ub[4]; int8_t rs[4];\n  float wmax[4], wmin[4]; unsigned long tUp[4]; float per[4]; int nUp[4];\n  for (uint8_t i = 0; i < 4; i++) {\n    w0[i] = 120.0f * Kp_[i]; ub[i] = 120.0f; rs[i] = 1;\n    wmax[i] = -1e9; wmin[i] = 1e9; tUp[i] = 0; per[i] = 0; nUp[i] = 0;\n  }\n  t0 = millis(); tl = micros();\n  while (millis() - t0 < 3000) {\n    if (micros() - tl >= 10000) {\n      float dt = (micros() - tl) * 1e-6f; tl = micros();\n      measure(dt);\n      unsigned long tm = millis() - t0;\n      for (uint8_t i = 0; i < 4; i++) {\n        float e = w0[i] - w[i];\n        int8_t old = rs[i];\n        if (e > eps) rs[i] = 1; else if (e < -eps) rs[i] = -1;\n        drive(i, ub[i] + rs[i] * h);\n        if (tm > 1200) {                                 // 跳过起振段\n          if (w[i] > wmax[i]) wmax[i] = w[i];\n          if (w[i] < wmin[i]) wmin[i] = w[i];\n          if (rs[i] == 1 && old == -1) {                 // 继电器上翻沿计周期\n            if (tUp[i]) { per[i] += (tm - tUp[i]); nUp[i]++; }\n            tUp[i] = tm;\n          }\n        }\n      }\n      Serial.print(F(\"R,\")); Serial.print(tm); Serial.print(',');\n      Serial.print(w0[0], 2); Serial.print(','); Serial.print(w[0], 3); Serial.print(',');\n      Serial.println((int)(ub[0] + rs[0] * h));\n    }\n  }\n  for (uint8_t i = 0; i < 4; i++) drive(i, 0);\n  float wmx = 0;\n  for (uint8_t i = 0; i < 4; i++) {\n    float a = 0.5f * (wmax[i] - wmin[i]);\n    float Tu = nUp[i] ? per[i] / nUp[i] * 1e-3f : 0.1f;\n    float Ku = 4.0f * h / (PI * sqrt(max(a * a - eps * eps, 1e-4f)));\n    float wu = TWO_PI / Tu;\n    float KK = Kp_[i] * Ku;\n    float tau = KK > 1.0f ? sqrt(KK * KK - 1.0f) / wu : 0.05f;\n    float L = (PI - asin(min(eps / a, 1.0f)) - atan(tau * wu)) / wu;\n    L = constrain(L, 0.005f, 0.2f);\n    // SIMC：τc = max(L, 0.03 s)\n    float tc = max(L, 0.03f);\n    Kc[i] = tau / (Kp_[i] * (tc + L));\n    Ti[i] = min(tau, 4.0f * (tc + L));\n    tuneKu[i] = Ku; tuneTu[i] = Tu; tuneTau[i] = tau; tuneL[i] = L;\n    wmx += Kp_[i] * 255.0f / 4.0f;\n    Serial.print(F(\"ID,\")); Serial.print(i + 1); Serial.print(',');\n    Serial.print(pol[i]); Serial.print(','); Serial.print(Kp_[i], 4); Serial.print(',');\n    Serial.print(a, 3); Serial.print(','); Serial.print(Tu, 3); Serial.print(',');\n    Serial.print(Ku, 2); Serial.print(','); Serial.print(tau, 3); Serial.print(',');\n    Serial.print(L, 3); Serial.print(','); Serial.print(Kc[i], 2); Serial.print(',');\n    Serial.println(Ti[i], 3);\n  }\n  WLIM = min(12.0f, 0.85f * wmx);\n  Serial.print(F(\"# 轮速上限 WLIM=\")); Serial.println(WLIM, 2);\n  // 以整定后的 PI 闭环制动到零速并保持 1 s\n  t0 = millis(); tl = micros();\n  while (millis() - t0 < 1000) {\n    if (micros() - tl >= 10000) {\n      float dt = (micros() - tl) * 1e-6f; tl = micros();\n      measure(dt);\n      for (uint8_t i = 0; i < 4; i++) pi(i, 0.0f, dt);\n    }\n  }\n  for (uint8_t i = 0; i < 4; i++) I_[i] = 0;\n}\n\n// ---------------- 指令、限幅与逆运动学 ----------------\nfloat cmd[3] = {0, 0, 0}, ref[3] = {0, 0, 0};          // 目标与斜坡后指令 (vx, vy, wz)\nfloat dc[4] = {0, 0, 0, 0}, de[4] = {0, 0, 0, 0};       // 指令转角、舵机转角估计（限速模型）\nfloat wr[4] = {0, 0, 0, 0};\nfloat distCm = 400.0f, gObs = 1.0f, kSat = 1.0f;\nint mode = 0; bool demo = true; unsigned long demoT0 = 0;\n\nvoid ramp(float dt) {\n  for (uint8_t k = 0; k < 3; k++) {\n    float lim = (k < 2 ? AMAX : ALMAX) * dt;\n    ref[k] += constrain(cmd[k] - ref[k], -lim, lim);\n  }\n}\nvoid ik(float dt) {\n  // 超声波速度调节：前进时距离 70 cm 起按比例减速，25 cm 停车（整体等比缩放以保持瞬心）\n  float vx = ref[0], vy = ref[1], wz = ref[2];\n  gObs = 1.0f;\n  if (vx > 0.02f) gObs = constrain((distCm - 25.0f) / 45.0f, 0.0f, 1.0f);\n  vx *= gObs; vy *= gObs; wz *= gObs;\n  float mx = 0;\n  for (uint8_t i = 0; i < 4; i++) {\n    float ux = vx - wz * WY[i], uy = vy + wz * WX[i];\n    float s = sqrt(ux * ux + uy * uy);\n    if (s > 0.02f) {\n      float d = atan2(uy, ux);\n      if (d > DLIM) { d -= PI; s = -s; }                // 转角翻转：保持在舵机行程内\n      else if (d < -DLIM) { d += PI; s = -s; }\n      dc[i] = d;\n    } else s = 0;                                       // 低速保持转角\n    float step = STEER_RATE * dt;                       // 舵机限速模型\n    de[i] += constrain(dc[i] - de[i], -step, step);\n    float c = cos(dc[i] - de[i]);\n    wr[i] = (fabs(dc[i] - de[i]) < 0.785f) ? s / RW * c : 0.0f;   // 转向先于驱动\n    mx = max(mx, fabs(wr[i]));\n  }\n  kSat = mx > WLIM ? WLIM / mx : 1.0f;                  // 等比限幅\n  for (uint8_t i = 0; i < 4; i++) { wr[i] *= kSat; steer(i, de[i]); }\n}\n\n// 演示序列：{时长 s, 模式号, vx, vy, wz}；模式 0 静止 1 直行 2 阿克曼 3 蟹行 4 反相 5 自旋 6 避障直行 7 高速反相\nconst float SEQ[][5] = {\n  {2.0f, 0, 0, 0, 0},\n  {4.0f, 1, 0.6f, 0, 0},\n  {1.5f, 0, 0, 0, 0},\n  {4.0f, 3, 0.4f, 0.4f, 0},\n  {1.5f, 0, 0, 0, 0},\n  {4.0f, 2, 0.5f, 0.145f, 0.5f},\n  {1.5f, 0, 0, 0, 0},\n  {4.0f, 4, 0.5f, 0, 0.8f},\n  {1.5f, 0, 0, 0, 0},\n  {4.0f, 5, 0, 0, 1.0f},\n  {1.5f, 0, 0, 0, 0},\n  {4.0f, 7, 1.1f, 0, 1.2f},                             // 高速反相转弯：外侧轮超限，检验等比限幅\n  {1.5f, 0, 0, 0, 0},\n  {14.0f, 6, 0.6f, 0, 0},                               // 避障段：拖动 HC-SR04 距离\n  {2.0f, 0, 0, 0, 0},\n};\nconst uint8_t NSEQ = sizeof(SEQ) / sizeof(SEQ[0]);\nvoid runDemo() {\n  float t = (millis() - demoT0) * 1e-3f, acc = 0;\n  for (uint8_t k = 0; k < NSEQ; k++) {\n    acc += SEQ[k][0];\n    if (t < acc) { mode = (int)SEQ[k][1]; cmd[0] = SEQ[k][2]; cmd[1] = SEQ[k][3]; cmd[2] = SEQ[k][4]; return; }\n  }\n  demo = false; mode = 0; cmd[0] = cmd[1] = cmd[2] = 0;\n  Serial.println(F(\"# 演示结束\"));\n}\n\n// ---------------- 串口指令 ----------------\nchar buf[48]; uint8_t nb = 0;\nvoid parse() {\n  buf[nb] = 0;\n  char *p = buf;\n  while (*p == ' ') p++;\n  char c = toupper(*p);\n  if (c == 'V') {                                       // V vx vy wz\n    char *q = p + 1;\n    for (uint8_t k = 0; k < 3; k++) cmd[k] = (float)strtod(q, &q);\n    cmd[0] = constrain(cmd[0], -VMAX, VMAX); cmd[1] = constrain(cmd[1], -VMAX, VMAX);\n    cmd[2] = constrain(cmd[2], -1.5f, 1.5f);\n    demo = false; mode = 9;\n    Serial.println(F(\"# OK V\"));\n  } else if (c == 'S') { demo = false; mode = 0; cmd[0] = cmd[1] = cmd[2] = 0; ref[0] = ref[1] = ref[2] = 0; Serial.println(F(\"# STOP\")); }\n  else if (c == 'D') { demo = true; demoT0 = millis(); Serial.println(F(\"# DEMO\")); }\n  else if (c == 'T') { tune(); }\n  else if (c == 'K') {\n    for (uint8_t i = 0; i < 4; i++) {\n      Serial.print(F(\"# w\")); Serial.print(i + 1); Serial.print(F(\" Kc=\")); Serial.print(Kc[i], 2);\n      Serial.print(F(\" Ti=\")); Serial.println(Ti[i], 3);\n    }\n  } else Serial.println(F(\"# ? 指令：V vx vy wz | S | D | T | K\"));\n}\nvoid serialIn() {\n  while (Serial.available()) {\n    char ch = Serial.read();\n    if (ch == '\\n' || ch == '\\r') { if (nb) parse(); nb = 0; }\n    else if (nb < sizeof(buf) - 1) buf[nb++] = ch;\n  }\n}\n\n// ---------------- 超声波（非阻塞） ----------------\nunsigned long tSonar = 0;\nvoid sonar() {\n  if (echoNew) {\n    noInterrupts(); unsigned long wd = echoW; echoNew = false; interrupts();\n    float d = wd / 58.0f;\n    if (d > 2.0f && d < 400.0f) distCm = d;\n  }\n  if (millis() - tSonar >= 60) {\n    tSonar = millis();\n    digitalWrite(TRIG, HIGH); delayMicroseconds(10); digitalWrite(TRIG, LOW);\n  }\n}\n\n// ---------------- 主程序 ----------------\nunsigned long tCtl = 0, tTx = 0, tStart = 0;\nvoid setup() {\n  Serial.begin(115200);\n  for (uint8_t i = 0; i < 4; i++) {\n    pinMode(PWM_P[i], OUTPUT); pinMode(IN1[i], OUTPUT); pinMode(IN2[i], OUTPUT);\n    pinMode(ENC_A[i], INPUT_PULLUP);\n    sv[i].attach(SERVO_P[i]); steer(i, 0);\n  }\n  pinMode(A8, INPUT_PULLUP); pinMode(A9, INPUT_PULLUP); pinMode(A10, INPUT_PULLUP); pinMode(A11, INPUT_PULLUP);\n  pinMode(A12, INPUT); pinMode(TRIG, OUTPUT);\n  pinMode(STBY1, OUTPUT); pinMode(STBY2, OUTPUT);\n  digitalWrite(STBY1, HIGH); digitalWrite(STBY2, HIGH);\n  attachInterrupt(digitalPinToInterrupt(ENC_A[0]), isrA0, CHANGE);\n  attachInterrupt(digitalPinToInterrupt(ENC_A[1]), isrA1, CHANGE);\n  attachInterrupt(digitalPinToInterrupt(ENC_A[2]), isrA2, CHANGE);\n  attachInterrupt(digitalPinToInterrupt(ENC_A[3]), isrA3, CHANGE);\n  pinkPrev = PINK;\n  PCMSK2 = 0x1F; PCICR |= (1 << PCIE2);\n  Serial.println(F(\"# 4WS 巡检机器人下位机 v1.0  (Mega2560, 100 Hz 控制 / 20 Hz 回传)\"));\n  tune();\n  Serial.println(F(\"H,t_ms,mode,vx,vy,wz,dist_cm,g_obs,k_sat,d1,d2,d3,d4,wr1,w1,wr2,w2,wr3,w3,wr4,w4,u1,u2,u3,u4\"));\n  tStart = millis(); demoT0 = millis(); tCtl = micros(); tTx = millis();\n}\n\nvoid loop() {\n  serialIn();\n  sonar();\n  if (micros() - tCtl >= 10000) {                       // 100 Hz 控制周期\n    float dt = (micros() - tCtl) * 1e-6f; tCtl = micros();\n    if (demo) runDemo();\n    ramp(dt);\n    ik(dt);\n    measure(dt);\n    for (uint8_t i = 0; i < 4; i++) pi(i, wr[i], dt);\n  }\n  if (millis() - tTx >= 50) {                           // 20 Hz 状态回传\n    tTx += 50;\n    Serial.print(F(\"S,\")); Serial.print(millis() - tStart); Serial.print(','); Serial.print(mode); Serial.print(',');\n    Serial.print(ref[0], 3); Serial.print(','); Serial.print(ref[1], 3); Serial.print(','); Serial.print(ref[2], 3); Serial.print(',');\n    Serial.print(distCm, 1); Serial.print(','); Serial.print(gObs, 2); Serial.print(','); Serial.print(kSat, 3);\n    for (uint8_t i = 0; i < 4; i++) { Serial.print(','); Serial.print(de[i] * 57.2958f, 1); }\n    for (uint8_t i = 0; i < 4; i++) { Serial.print(','); Serial.print(wr[i], 2); Serial.print(','); Serial.print(w[i], 2); }\n    for (uint8_t i = 0; i < 4; i++) { Serial.print(','); Serial.print((int)u_[i]); }\n    Serial.println();\n  }\n}\n"
+   }
+  ]
+ },
+ "components": [
+  {
+   "id": "sonar",
+   "metadataId": "hc-sr04",
+   "x": 130,
+   "y": -130,
+   "properties": {
+    "distance": 200
+   }
+  },
+  {
+   "id": "drvF",
+   "metadataId": "pro-tb6612fng",
+   "x": 520,
+   "y": -70,
+   "properties": {}
+  },
+  {
+   "id": "drvR",
+   "metadataId": "pro-tb6612fng",
+   "x": 520,
+   "y": 180,
+   "properties": {}
+  },
+  {
+   "id": "m1",
+   "metadataId": "pro-gear-motor-encoder",
+   "x": 770,
+   "y": -150,
+   "properties": {
+    "ppr": 11,
+    "gearRatio": 30
+   }
+  },
+  {
+   "id": "m2",
+   "metadataId": "pro-gear-motor-encoder",
+   "x": 770,
+   "y": 10,
+   "properties": {
+    "ppr": 11,
+    "gearRatio": 30
+   }
+  },
+  {
+   "id": "m3",
+   "metadataId": "pro-gear-motor-encoder",
+   "x": 770,
+   "y": 170,
+   "properties": {
+    "ppr": 11,
+    "gearRatio": 30
+   }
+  },
+  {
+   "id": "m4",
+   "metadataId": "pro-gear-motor-encoder",
+   "x": 770,
+   "y": 330,
+   "properties": {
+    "ppr": 11,
+    "gearRatio": 30
+   }
+  },
+  {
+   "id": "sv1",
+   "metadataId": "servo",
+   "x": 30,
+   "y": 360,
+   "properties": {}
+  },
+  {
+   "id": "sv2",
+   "metadataId": "servo",
+   "x": 210,
+   "y": 360,
+   "properties": {}
+  },
+  {
+   "id": "sv3",
+   "metadataId": "servo",
+   "x": 390,
+   "y": 360,
+   "properties": {}
+  },
+  {
+   "id": "sv4",
+   "metadataId": "servo",
+   "x": 570,
+   "y": 360,
+   "properties": {}
+  }
+ ],
+ "wires": [
+  {
+   "id": "w0",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "9",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "PWMA",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fb8c00"
+  },
+  {
+   "id": "w1",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "30",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "AIN1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w2",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "31",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "AIN2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w3",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "10",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "PWMB",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fb8c00"
+  },
+  {
+   "id": "w4",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "32",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "BIN1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w5",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "33",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "BIN2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w6",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "38",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "STBY",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w7",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V.1",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "VCC",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w8",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V.1",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "VM",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w9",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.4",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w10",
+   "start": {
+    "componentId": "drvF",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvF",
+    "pinName": "GND.2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w11",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "11",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "PWMA",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fb8c00"
+  },
+  {
+   "id": "w12",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "34",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "AIN1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w13",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "35",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "AIN2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w14",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "12",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "PWMB",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fb8c00"
+  },
+  {
+   "id": "w15",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "36",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "BIN1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w16",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "37",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "BIN2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w17",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "39",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "STBY",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w18",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V.2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "VCC",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w19",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V.2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "VM",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w20",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.5",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w21",
+   "start": {
+    "componentId": "drvR",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "drvR",
+    "pinName": "GND.2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w22",
+   "start": {
+    "componentId": "drvF",
+    "pinName": "AO1",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m1",
+    "pinName": "M1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w23",
+   "start": {
+    "componentId": "drvF",
+    "pinName": "AO2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m1",
+    "pinName": "M2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w24",
+   "start": {
+    "componentId": "drvF",
+    "pinName": "BO1",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m2",
+    "pinName": "M1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w25",
+   "start": {
+    "componentId": "drvF",
+    "pinName": "BO2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m2",
+    "pinName": "M2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w26",
+   "start": {
+    "componentId": "drvR",
+    "pinName": "AO1",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m3",
+    "pinName": "M1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w27",
+   "start": {
+    "componentId": "drvR",
+    "pinName": "AO2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m3",
+    "pinName": "M2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w28",
+   "start": {
+    "componentId": "drvR",
+    "pinName": "BO1",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m4",
+    "pinName": "M1",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w29",
+   "start": {
+    "componentId": "drvR",
+    "pinName": "BO2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m4",
+    "pinName": "M2",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#8e24aa"
+  },
+  {
+   "id": "w30",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m1",
+    "pinName": "A",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w31",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "A8",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m1",
+    "pinName": "B",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w32",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m1",
+    "pinName": "VCC",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w33",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m1",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w34",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "3",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m2",
+    "pinName": "A",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w35",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "A9",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m2",
+    "pinName": "B",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w36",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m2",
+    "pinName": "VCC",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w37",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m2",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w38",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "18",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m3",
+    "pinName": "A",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w39",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "A10",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m3",
+    "pinName": "B",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w40",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m3",
+    "pinName": "VCC",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w41",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m3",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w42",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "19",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m4",
+    "pinName": "A",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w43",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "A11",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m4",
+    "pinName": "B",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#43a047"
+  },
+  {
+   "id": "w44",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m4",
+    "pinName": "VCC",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w45",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.2",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "m4",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w46",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "22",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv1",
+    "pinName": "PWM",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fdd835"
+  },
+  {
+   "id": "w47",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv1",
+    "pinName": "V+",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w48",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.3",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv1",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w49",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "23",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv2",
+    "pinName": "PWM",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fdd835"
+  },
+  {
+   "id": "w50",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv2",
+    "pinName": "V+",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w51",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.3",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv2",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w52",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "24",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv3",
+    "pinName": "PWM",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fdd835"
+  },
+  {
+   "id": "w53",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv3",
+    "pinName": "V+",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w54",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.3",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv3",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w55",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "25",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv4",
+    "pinName": "PWM",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#fdd835"
+  },
+  {
+   "id": "w56",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv4",
+    "pinName": "V+",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w57",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.3",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sv4",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  },
+  {
+   "id": "w58",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "26",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sonar",
+    "pinName": "TRIG",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w59",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "A12",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sonar",
+    "pinName": "ECHO",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#1e88e5"
+  },
+  {
+   "id": "w60",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "5V",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sonar",
+    "pinName": "VCC",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#e53935"
+  },
+  {
+   "id": "w61",
+   "start": {
+    "componentId": "arduino-mega",
+    "pinName": "GND.1",
+    "x": 0,
+    "y": 0
+   },
+   "end": {
+    "componentId": "sonar",
+    "pinName": "GND",
+    "x": 0,
+    "y": 0
+   },
+   "waypoints": [],
+   "color": "#424242"
+  }
+ ],
+ "activeBoardId": "arduino-mega"
+}

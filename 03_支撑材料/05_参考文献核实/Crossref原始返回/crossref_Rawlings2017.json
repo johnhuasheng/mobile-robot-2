@@ -1,0 +1,1699 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 10663457,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       10,
+       22
+      ]
+     ],
+     "date-time": "2026-10-22T14:11:37Z",
+     "timestamp": 1792678297132,
+     "version": "4.5.0"
+    },
+    "reference-count": 1,
+    "publisher": "Elsevier BV",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2001,
+         3,
+         1
+        ]
+       ],
+       "date-time": "2001-03-01T00:00:00Z",
+       "timestamp": 983404800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Automatica"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2001,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1016/s0005-1098(00)00173-4",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2002,
+       7,
+       25
+      ]
+     ],
+     "date-time": "2002-07-25T14:17:26Z",
+     "timestamp": 1027606646000
+    },
+    "page": "483",
+    "source": "Crossref",
+    "is-referenced-by-count": 36,
+    "title": [
+     "Correction to “Constrained model predictive control: stability and optimality”"
+    ],
+    "prefix": "10.1016",
+    "volume": "37",
+    "author": [
+     {
+      "given": "D.Q",
+      "family": "Mayne",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J.B",
+      "family": "Rawlings",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "reference": [
+     {
+      "key": "10.1016/S0005-1098(00)00173-4_BIB1",
+      "doi-asserted-by": "crossref",
+      "first-page": "789",
+      "DOI": "10.1016/S0005-1098(99)00214-9",
+      "article-title": "Constrained model predictive control: stability and optimality",
+      "volume": "36",
+      "author": "Mayne",
+      "year": "2000",
+      "journal-title": "Automatica"
+     }
+    ],
+    "container-title": [
+     "Automatica"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0005109800001734?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0005109800001734?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       4,
+       23
+      ]
+     ],
+     "date-time": "2019-04-23T20:27:51Z",
+     "timestamp": 1556051271000
+    },
+    "score": 40.633965,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0005109800001734"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2001,
+       3
+      ]
+     ]
+    },
+    "references-count": 1,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        2001,
+        3
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0005109800001734"
+    ],
+    "URL": "https://doi.org/10.1016/s0005-1098(00)00173-4",
+    "ISSN": [
+     "0005-1098"
+    ],
+    "issn-type": [
+     {
+      "value": "0005-1098",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2001,
+       3
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       10
+      ]
+     ],
+     "date-time": "2026-12-10T06:26:18Z",
+     "timestamp": 1796883978822,
+     "version": "4.11.3"
+    },
+    "reference-count": 125,
+    "publisher": "Elsevier BV",
+    "issue": "6",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2000,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2000-06-01T00:00:00Z",
+       "timestamp": 959817600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Automatica"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2000,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1016/s0005-1098(99)00214-9",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2002,
+       7,
+       25
+      ]
+     ],
+     "date-time": "2002-07-25T22:18:34Z",
+     "timestamp": 1027635514000
+    },
+    "page": "789-814",
+    "source": "Crossref",
+    "is-referenced-by-count": 7594,
+    "title": [
+     "Constrained model predictive control: Stability and optimality"
+    ],
+    "prefix": "10.1016",
+    "volume": "36",
+    "author": [
+     {
+      "given": "D.Q.",
+      "family": "Mayne",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J.B.",
+      "family": "Rawlings",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "C.V.",
+      "family": "Rao",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "P.O.M.",
+      "family": "Scokaert",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "reference": [
+     {
+      "issue": "9",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB1",
+      "doi-asserted-by": "crossref",
+      "first-page": "1353",
+      "DOI": "10.1016/0005-1098(95)00042-U",
+      "article-title": "Stability of a truncated infinite constrained receding horizon scheme",
+      "volume": "31",
+      "author": "Alamir",
+      "year": "1995",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB2",
+      "unstructured": "Allgöwer, F., & Zheng, A. (1999). Model predictive control: Assessment and future directions. Proceedings of international workshop on model predictive control, Ascona, 1998, Berlin: Springer."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB3",
+      "unstructured": "Allwright, J. C., (1993). On min-max model-based predictive control. Proceedings Oxford symposium on advances in model based predictive control, Oxford (pp. 4153–426)."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB4",
+      "unstructured": "Åström, K. J. (1970). Introduction to stochastic control theory, New York, USA: Academic Press."
+     },
+     {
+      "issue": "4",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB5",
+      "doi-asserted-by": "crossref",
+      "first-page": "797",
+      "DOI": "10.1080/002071797223343",
+      "article-title": "Robust model predictive control of stable linear systems",
+      "volume": "68",
+      "author": "Badgwell",
+      "year": "1997",
+      "journal-title": "International Journal of Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB6",
+      "unstructured": "Bellman, R. (1957). Dynamic programming. Princeton: Princeton University Press."
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB7",
+      "doi-asserted-by": "crossref",
+      "first-page": "1255",
+      "DOI": "10.1016/S0005-1098(98)00066-1",
+      "article-title": "A predictive controller with artificial Lyapunov function for linear systems with input/state constraints",
+      "volume": "34",
+      "author": "Bemporad",
+      "year": "1998",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB8",
+      "doi-asserted-by": "crossref",
+      "first-page": "415",
+      "DOI": "10.1109/9.661611",
+      "article-title": "Reference governor for constrained nonlinear systems",
+      "volume": "43",
+      "author": "Bemporad",
+      "year": "1998",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB9",
+      "doi-asserted-by": "crossref",
+      "first-page": "340",
+      "DOI": "10.1109/9.557577",
+      "article-title": "Nonlinear control of constrained linear systems via predictive reference management",
+      "volume": "42",
+      "author": "Bemporad",
+      "year": "1997",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB10",
+      "doi-asserted-by": "crossref",
+      "first-page": "2013",
+      "DOI": "10.1016/0005-1098(94)90064-7",
+      "article-title": "On the stabilizing property of SIORHC",
+      "volume": "30",
+      "author": "Bemporad",
+      "year": "1995",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB11",
+      "unstructured": "Bemporad, A., & Morari, M. (1998). Predictive control of constrained hybrid systems. Preprints of international symposium on nonlinear model predictive control: Assessment and future directions, Monte Verità, Ascona, Switzerland (pp. 108–127)."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB12",
+      "doi-asserted-by": "crossref",
+      "first-page": "407",
+      "DOI": "10.1016/S0005-1098(98)00178-2",
+      "article-title": "Control of systems integrating logic, dynamics, and constraints",
+      "volume": "35",
+      "author": "Bemporad",
+      "year": "1999",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB13",
+      "doi-asserted-by": "crossref",
+      "first-page": "451",
+      "DOI": "10.1016/S0005-1098(97)00213-6",
+      "article-title": "Fulfilling hard constraints in uncertain linear systems by reference managing",
+      "volume": "34",
+      "author": "Bemporad",
+      "year": "1998",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "5–6",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB14",
+      "doi-asserted-by": "crossref",
+      "first-page": "301",
+      "DOI": "10.1016/S0959-1524(98)00009-2",
+      "article-title": "Advances in nonlinear programming concepts for process control",
+      "volume": "8",
+      "author": "Biegler",
+      "year": "1998",
+      "journal-title": "Journal of Process Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB15",
+      "unstructured": "Bitmead, R. R., Gevers, M., & Wertz, V. (1990). Adaptive optimal control — The thinking man’s GPC. Englewood Cliffs, NJ: Prentice-Hall."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB16",
+      "unstructured": "Camacho, E., & Bordons, C. (1998). Model predictive control. Berlin: Springer."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB17",
+      "doi-asserted-by": "crossref",
+      "first-page": "349",
+      "DOI": "10.1016/0005-1098(82)90096-6",
+      "article-title": "On receding horizon feedback control",
+      "volume": "18",
+      "author": "Chen",
+      "year": "1982",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB18",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Chen, H., & Allgöwer, F. (1998a). Nonlinear model predictive control schemes with guaranteed stability. In: R. Berber, C. Kravaris (Eds.), NATO ASI on nonlinear model based process control (pp. 465–494). Dordrecht: Kluwer.",
+      "DOI": "10.1007/978-94-011-5094-1_16"
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB19",
+      "doi-asserted-by": "crossref",
+      "first-page": "1205",
+      "DOI": "10.1016/S0005-1098(98)00073-9",
+      "article-title": "A quasi-infinite horizon nonlinear model predictive control scheme with guaranteed stability",
+      "volume": "14",
+      "author": "Chen",
+      "year": "1998",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB20",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Chen, H., Scherer, C., & Allgöwer, F. (1997). A game theoretic approach to nonlinear robust receding horizon control of constrained systems. Proceedings of the American control conference, Albuquerque, NM.",
+      "DOI": "10.1109/ACC.1997.612023"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB21",
+      "doi-asserted-by": "crossref",
+      "first-page": "278",
+      "DOI": "10.1016/S0947-3580(96)70052-3",
+      "article-title": "Dual receding horizon control of constrained discrete-time systems",
+      "volume": "2",
+      "author": "Chisci",
+      "year": "1996",
+      "journal-title": "European Journal of Control"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB22",
+      "doi-asserted-by": "crossref",
+      "first-page": "614",
+      "DOI": "10.1109/9.280772",
+      "article-title": "Stabilizing I-O receding horizon control of CARMA plants",
+      "volume": "39",
+      "author": "Chisci",
+      "year": "1994",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB23",
+      "doi-asserted-by": "crossref",
+      "first-page": "121",
+      "DOI": "10.1016/S0167-6911(96)00057-6",
+      "article-title": "On constrained infinite-time linear quadratic optimal control",
+      "volume": "29",
+      "author": "Chmielewski",
+      "year": "1996",
+      "journal-title": "Systems & Control Letters"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB24",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Clarke, D. W. (1994). Advances in model predictive control. Oxford, UK: Oxford Science Publications.",
+      "DOI": "10.1093/oso/9780198562924.001.0001"
+     },
+     {
+      "issue": "2",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB25",
+      "doi-asserted-by": "crossref",
+      "first-page": "137",
+      "DOI": "10.1016/0005-1098(87)90087-2",
+      "article-title": "Generalized predictive control. Part 1: The basic algorithms",
+      "volume": "23",
+      "author": "Clarke",
+      "year": "1987",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "2",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB26",
+      "doi-asserted-by": "crossref",
+      "first-page": "149",
+      "DOI": "10.1016/0005-1098(87)90088-4",
+      "article-title": "Generalized predictive control. Part 2: Extensions and interpretations",
+      "volume": "23",
+      "author": "Clarke",
+      "year": "1987",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB27",
+      "doi-asserted-by": "crossref",
+      "first-page": "347",
+      "DOI": "10.1049/ip-d.1991.0047",
+      "article-title": "Constrained receding horizon predictive control",
+      "volume": "138",
+      "author": "Clarke",
+      "year": "1991",
+      "journal-title": "Proceedings of the IEE, Part D, Control theory and applications"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB28",
+      "unstructured": "Cutler, C. R., & Ramaker, B. L. (1980). Dynamic matrix control — a computer control algorithm. Proceedings Joint Automatic Control Conference, San Francisco, CA."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB29",
+      "doi-asserted-by": "crossref",
+      "unstructured": "De Keyser, R. M., & Van Cauwenberghe, A. R. (1979). A self-tuning predictor as operator guide. Proceedings of the fifth IFAC symposium on identification and system parameter estimation (pp. 1249–1256). Oxford: Pergamon.",
+      "DOI": "10.1016/S1474-6670(17)65550-2"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB30",
+      "doi-asserted-by": "crossref",
+      "unstructured": "De Nicolao, G., Magnani, L., Magni, L., & Scattolini, R. (1999a). On stabilizing receding horizon control for nonlinear discrete time systems. Proceedings of 38th IEEE conference on decision and control.",
+      "DOI": "10.1007/BFb0109883"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB31",
+      "doi-asserted-by": "crossref",
+      "first-page": "451",
+      "DOI": "10.1109/9.486649",
+      "article-title": "On the robustness of receding horizon control with terminal constraints",
+      "volume": "41",
+      "author": "De Nicolao",
+      "year": "1996",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB32",
+      "doi-asserted-by": "crossref",
+      "first-page": "1475",
+      "DOI": "10.1016/0005-1098(96)00082-9",
+      "article-title": "Robust predictive control of systems with uncertain impulse response",
+      "volume": "32",
+      "author": "De Nicolao",
+      "year": "1996",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB33",
+      "unstructured": "De Nicolao, G., Magni, L., & Scattolini, R. (1996c). Stabilizing nonlinear receding horizon control via a nonquadratic penalty. Proceedings of the IMACS multiconference CESA, vol. 1, Lille, France (pp. 185–187)."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB34",
+      "unstructured": "De Nicolao, G., Magni, L., & Scattolini, R. (1998). Stability and robustness of nonlinear receding horizon control. International symposium on nonlinear model predictive control: Assessment and future directions, Ascona."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB35",
+      "doi-asserted-by": "crossref",
+      "unstructured": "De Nicolao, G., Magni, L., & Scattolini, R. (1999b). Robustness of receding horizon control for nonlinear discrete-time systems. Robustness in identification and control. Berlin: Springer, to appear.",
+      "DOI": "10.1007/BFb0109883"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB36",
+      "unstructured": "De Nicolao, G., & Sepulchre, R. (1997). Fake Riccati equations for stable receding-horizon control. Proceedings of ECC conference."
+     },
+     {
+      "issue": "7",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB37",
+      "doi-asserted-by": "crossref",
+      "first-page": "1138",
+      "DOI": "10.1002/aic.690400706",
+      "article-title": "Constraint handling and stability properties of model-predictive control",
+      "volume": "40",
+      "author": "De Oliveira",
+      "year": "1994",
+      "journal-title": "A.I.Ch.E. Journal"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB38",
+      "doi-asserted-by": "crossref",
+      "unstructured": "De Oliveira, S. L., Nevistic, V., & Morari, M. (1995). Control of nonlinear systems subject to input constraints. IFAC symposium on nonlinear control system design, Tahoe City, CA (pp. 15–20).",
+      "DOI": "10.1016/S1474-6670(17)46798-X"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB39",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Fleming, W. H., & Rishel, R. W. (1975). Deterministic and stochastic optimal control. New York: Springer.",
+      "DOI": "10.1007/978-1-4612-6380-7"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB40",
+      "unstructured": "Gallestey, E., & James, M. R. (1999). H∞ control of nonlinear systems using receding horizon controllers, in preparation."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB41",
+      "doi-asserted-by": "crossref",
+      "first-page": "73",
+      "DOI": "10.1080/00986448608911397",
+      "article-title": "Quadratic programming solution of dynamic matrix control (QDMC)",
+      "volume": "46",
+      "author": "Garcı́a",
+      "year": "1986",
+      "journal-title": "Chemical Engineering Communications"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB42",
+      "doi-asserted-by": "crossref",
+      "first-page": "335",
+      "DOI": "10.1016/0005-1098(89)90002-2",
+      "article-title": "Model predictive control",
+      "volume": "25",
+      "author": "Garcı́a",
+      "year": "1989",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB43",
+      "first-page": "205",
+      "article-title": "Commande multivariable en présence de constraintes de type inégalité",
+      "volume": "17",
+      "author": "Gauthier",
+      "year": "1983",
+      "journal-title": "Revue d'Automatique d'Informatique et de Recherche Opérationnelle (RAIRO)"
+     },
+     {
+      "issue": "12",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB44",
+      "doi-asserted-by": "crossref",
+      "first-page": "1954",
+      "DOI": "10.1002/aic.690391206",
+      "article-title": "Robust stability analysis of constrained l1 norm model predictive control",
+      "volume": "39",
+      "author": "Genceli",
+      "year": "1993",
+      "journal-title": "A.I.Ch.E. Journal"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB45",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Gilbert, E. C., Kolmanovsky, I., & Tan, K. T. (1994). Nonlinear control of discrete-time linear systems with state and control constraints: A reference governor with global convergence properties. Proceedings of the 33rd IEEE conference on decision and control. Lake Buena Vista, FL (pp. 144–149).",
+      "DOI": "10.1109/CDC.1994.411031"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB46",
+      "doi-asserted-by": "crossref",
+      "first-page": "1008",
+      "DOI": "10.1109/9.83532",
+      "article-title": "Linear systems with state and control constraints",
+      "volume": "AC-36",
+      "author": "Gilbert",
+      "year": "1991",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB47",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Jadbabaie, A., Yu, J., & Hauser, J. (1999). Unconstrained receding horizon control of nonlinear systems. IEEE Transactions on Automatic Control, submitted.",
+      "DOI": "10.1109/CDC.1999.827794"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB48",
+      "first-page": "102",
+      "article-title": "Contributions to the theory of optimal control",
+      "volume": "5",
+      "author": "Kalman",
+      "year": "1960",
+      "journal-title": "Boletin Sociedad Matematica Mexicana"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB49",
+      "unstructured": "Kantor, J. C., Garcı́a, C. E., & Carnahan, B. (1997). (Eds.), Fifth international conference on chemical process control, CACHE, A.I.Ch.E."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB50",
+      "unstructured": "Keerthi, S. S. (1986). Optimal feedback control of discrete-time systems with state-control constraints and general cost functions. Ph.D. thesis, University of Michigan."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB51",
+      "doi-asserted-by": "crossref",
+      "first-page": "265",
+      "DOI": "10.1007/BF00938540",
+      "article-title": "Optimal, infinite horizon feedback laws for a general class of constrained discrete time systems",
+      "volume": "57",
+      "author": "Keerthi",
+      "year": "1988",
+      "journal-title": "Journal of Optimization Theory and Application"
+     },
+     {
+      "issue": "12",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB52",
+      "first-page": "693",
+      "article-title": "An easy way to stabilize a linear constant system",
+      "volume": "15",
+      "author": "Kleinman",
+      "year": "1970",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB53",
+      "doi-asserted-by": "crossref",
+      "first-page": "1361",
+      "DOI": "10.1016/0005-1098(96)00063-5",
+      "article-title": "Robust constrained model predictive control using linear matrix inequalities",
+      "volume": "32",
+      "author": "Kothare",
+      "year": "1996",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "1",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB54",
+      "doi-asserted-by": "crossref",
+      "first-page": "3",
+      "DOI": "10.1016/S0959-1524(96)00006-6",
+      "article-title": "Input–output linearizing control of constrained nonlinear processes",
+      "volume": "7",
+      "author": "Kurtz",
+      "year": "1997",
+      "journal-title": "Journal of Process Control"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB55",
+      "doi-asserted-by": "crossref",
+      "first-page": "631",
+      "DOI": "10.1080/00207178308932998",
+      "article-title": "Stabilizing state-feedback design via the moving horizon method",
+      "volume": "37",
+      "author": "Kwon",
+      "year": "1983",
+      "journal-title": "International Journal of Control"
+     },
+     {
+      "issue": "5",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB56",
+      "doi-asserted-by": "crossref",
+      "first-page": "838",
+      "DOI": "10.1109/TAC.1977.1101619",
+      "article-title": "A modified quadratic cost problem and feedback stabilization of a linear system",
+      "volume": "22",
+      "author": "Kwon",
+      "year": "1977",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB57",
+      "unstructured": "Lall, S., & Glover, K. (1994). A game theoretic approach to moving horizon control. In: D. W. Clarke, Advances in model-based predictive control (pp. 131–1441). Oxford: Oxford University Press."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB58",
+      "unstructured": "Lee, E. B., & Markus, L. (1967). Foundations of optimal control theory. New York: Wiley."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB59",
+      "unstructured": "Lee, J. H., & Cooley, B. (1997). Recent advances in model predictive control and other related areas. In: J. C. Kantor, C.E. Garcı́a, & B. Carnahan (Eds.), Fifth international conference on chemical process control, CACHE, AIChE (pp. 201–216)."
+     },
+     {
+      "issue": "4",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB60",
+      "doi-asserted-by": "crossref",
+      "first-page": "707",
+      "DOI": "10.1016/0005-1098(94)90159-7",
+      "article-title": "State-space interpretation of model predictive control",
+      "volume": "30",
+      "author": "Lee",
+      "year": "1994",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "5",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB61",
+      "doi-asserted-by": "crossref",
+      "first-page": "763",
+      "DOI": "10.1016/S0005-1098(96)00255-5",
+      "article-title": "Worst-case formulations of model predictive control for systems with bounded parameters",
+      "volume": "33",
+      "author": "Lee",
+      "year": "1997",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB62",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Magni, L., De Nicolao, G., & Scattolini, R. (1998). Output feedback receding-horizon control of discrete-time nonlinear systems. Proceedings of the IFAC nonlinear control systems design symposium, Enschede, The Netherlands.",
+      "DOI": "10.1016/S1474-6670(17)40370-3"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB63",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Magni, M., De Nicolao, G., Scattolini, R., & Allgöwer, F. (1999a). H∞ receding horizon control for non-linear discrete-time systems. Systems & Control Letters, submitted.",
+      "DOI": "10.1007/BFb0109883"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB64",
+      "unstructured": "Magni, L., Nijmeijer, H., & van der Schaft, A. (1999b). A receding horizon approach to the nonlinear H∞ problem. Automatica, submitted."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB65",
+      "doi-asserted-by": "crossref",
+      "first-page": "241",
+      "DOI": "10.1016/S0167-6911(97)00079-0",
+      "article-title": "Stability margins of nonlinear receding-horizon control via inverse optimality",
+      "volume": "32",
+      "author": "Magni",
+      "year": "1997",
+      "journal-title": "Systems & Control Letters"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB66",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Marquis, P., & Broustail, J. P. (1988). SMOC, a bridge between state space and model predictive controllers: application to the automation of a hydrotreating unit. In: T. J. McAvoy, Y. Arkun, & E. Zafiriou (Eds.), Proceedings of the IFAC workshop on model based process control (pp. 37–43). Oxford: Pergamon Press.",
+      "DOI": "10.1016/B978-0-08-035735-5.50010-3"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB67",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Mayne, D. Q. (1995). Optimization in model based control, Proceedings of the IFAC symposium on dynamics and control chemical reactors and batch processes (Dycord+’95), Helsingor, Denmark (pp. 229–242). Oxford: Elsevier Science. Plenary address.",
+      "DOI": "10.1016/S1474-6670(17)47043-1"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB68",
+      "unstructured": "Mayne, D. Q. (1997). Nonlinear model predictive control: An assessment. In: J. C. Kantor, C. E. Garcı́a, & B. Carnahan (Eds.), Fifth International Conference on Chemical Process Control, CACHE, A.I.Ch.E. (pp. 217–231)."
+     },
+     {
+      "issue": "5",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB69",
+      "doi-asserted-by": "crossref",
+      "first-page": "814",
+      "DOI": "10.1109/9.57020",
+      "article-title": "Receding horizon control of non-linear systems",
+      "volume": "35",
+      "author": "Mayne",
+      "year": "1990",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB70",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Meadows, E. S. (1997). Dynamic programming and model predictive control. Proceedings of American Control Conference, Albuquerque (pp. 1635–1639).",
+      "DOI": "10.1109/ACC.1997.610861"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB71",
+      "doi-asserted-by": "crossref",
+      "first-page": "61",
+      "DOI": "10.1177/107754639800400105",
+      "article-title": "Feedback through steady-state target optimization for nonlinear model predictive control",
+      "volume": "4",
+      "author": "Meadows",
+      "year": "1998",
+      "journal-title": "Journal of Vibration and Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB72",
+      "doi-asserted-by": "crossref",
+      "first-page": "1217",
+      "DOI": "10.1080/00207179508921593",
+      "article-title": "Receding horizon control and discontinuous state feedback stabilization",
+      "volume": "62",
+      "author": "Meadows",
+      "year": "1995",
+      "journal-title": "International Journal of Control"
+     },
+     {
+      "issue": "1",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB73",
+      "doi-asserted-by": "crossref",
+      "first-page": "2",
+      "DOI": "10.1016/S0947-3580(97)70058-X",
+      "article-title": "A new formulation of receding horizon control without a terminal constraint on the state",
+      "volume": "3",
+      "author": "Michalska",
+      "year": "1997",
+      "journal-title": "European Journal of Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB74",
+      "doi-asserted-by": "crossref",
+      "first-page": "1623",
+      "DOI": "10.1109/9.262032",
+      "article-title": "Robust receding horizon control of constrained nonlinear systems",
+      "volume": "38",
+      "author": "Michalska",
+      "year": "1993",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "6",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB75",
+      "doi-asserted-by": "crossref",
+      "first-page": "995",
+      "DOI": "10.1109/9.388677",
+      "article-title": "Moving horizon observers and observer-based control",
+      "volume": "40",
+      "author": "Michalska",
+      "year": "1995",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB76",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Morari, M., Bemporad, A., & Mignone, D. (1999). A framework for control, state estimation and verification of hybrid systems. Automatisierungstechnik, to appear.",
+      "DOI": "10.1524/auto.1999.47.8.374"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB77",
+      "unstructured": "Morari, M., & De Oliveira, S. L. (1998). Contractive model predictive control for constrained nonlinear systems. IEEE Transactions on Automatic Control, in press."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB78",
+      "doi-asserted-by": "crossref",
+      "first-page": "667",
+      "DOI": "10.1016/S0098-1354(98)00301-9",
+      "article-title": "Model predictive control: Past, present and future",
+      "volume": "23",
+      "author": "Morari",
+      "year": "1999",
+      "journal-title": "Computers and Chemical Engineering"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB79",
+      "unstructured": "Mosca, E. (1994). Optimal, predictive and adaptive control, Information and system science Series. Englewoods Cliffs, NJ: Prentice Hall."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB80",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Mosca, E., Lemos, J. M., & Zhang, J. (1990). Stabilizing I/O receding horizon control. Proceedings 29th IEEE conference on decision and control, Honolulu (pp. 2518–2523).",
+      "DOI": "10.1109/CDC.1990.203454"
+     },
+     {
+      "issue": "6",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB81",
+      "doi-asserted-by": "crossref",
+      "first-page": "1229",
+      "DOI": "10.1016/0005-1098(92)90065-N",
+      "article-title": "Stable redesign of predictive control",
+      "volume": "28",
+      "author": "Mosca",
+      "year": "1992",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "2",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB82",
+      "doi-asserted-by": "crossref",
+      "first-page": "262",
+      "DOI": "10.1002/aic.690390208",
+      "article-title": "Model predictive control with linear models",
+      "volume": "39",
+      "author": "Muske",
+      "year": "1993",
+      "journal-title": "A.I.Ch.E. Journal"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB83",
+      "unstructured": "Nevistić, V., & Primbs, J. A. (1997). Finite receding horizon linear quadratic control: A unifying theory for stability and performance analysis. Technical Report CIT-CDS 97-001, California Institute of Technology, Pasadena, CA."
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB84",
+      "doi-asserted-by": "crossref",
+      "first-page": "1443",
+      "DOI": "10.1016/0005-1098(95)00044-W",
+      "article-title": "A receding horizon regulator for nonlinear systems and a neural approximation",
+      "volume": "31",
+      "author": "Parisini",
+      "year": "1995",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB85",
+      "doi-asserted-by": "crossref",
+      "first-page": "39",
+      "DOI": "10.1016/0005-1098(84)90063-3",
+      "article-title": "Predictor-based self tuning control",
+      "volume": "20",
+      "author": "Peterka",
+      "year": "1984",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB86",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Polak, E. (1997), Optimization: Algorithms and consistent approximations. New York: Springer, ISBN 0-387-94971-2.",
+      "DOI": "10.1007/978-1-4612-0663-7"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB87",
+      "doi-asserted-by": "crossref",
+      "first-page": "613",
+      "DOI": "10.1080/00207179308923019",
+      "article-title": "Moving horizon control of linear systems with input saturation and plant uncertainty — Part 1: Robustness",
+      "volume": "58",
+      "author": "Polak",
+      "year": "1993",
+      "journal-title": "International Journal of Control"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB88",
+      "doi-asserted-by": "crossref",
+      "first-page": "639",
+      "DOI": "10.1080/00207179308923020",
+      "article-title": "Moving horizon control of linear systems with input saturation and plant uncertainty-Part 2: Disturbance rejection and tracking",
+      "volume": "58",
+      "author": "Polak",
+      "year": "1993",
+      "journal-title": "International Journal of Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB89",
+      "doi-asserted-by": "crossref",
+      "first-page": "379",
+      "DOI": "10.1109/9.192194",
+      "article-title": "Fake algebraic Riccati techniques and stability",
+      "volume": "AC-31",
+      "author": "Poubelle",
+      "year": "1988",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB90",
+      "unstructured": "Prett, D. M., & Gillette, R. D. (1980). Optimization and constrained multivariable control of a catalytic cracking unit. Proceedings of the joint automatic control conference WP5-c."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB91",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Primbs, J. A., & Nevistić, V. (1997). Constrained finite receding horizon linear quadratic control. Technical Report CIT-CDS 97-002, California Institute of Technology, Pasadena, CA.",
+      "DOI": "10.1109/CDC.1997.652335"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB92",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Primbs, J. A., Nevistić, V., & Doyle, J. C. (1998). On receding horizon extensions and control Lyapunov functions. Proceedings of the American automatic control conference. pp. 3276–3280.",
+      "DOI": "10.1109/ACC.1998.703180"
+     },
+     {
+      "issue": "7",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB93",
+      "first-page": "837",
+      "article-title": "Use of linear programming methods for synthesizing sampled-data automatic systems",
+      "volume": "24",
+      "author": "Propoi",
+      "year": "1963",
+      "journal-title": "Automation and Remote Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB94",
+      "unstructured": "Qin, S. J., & Badgwell, T. A. (1997). An overview of industrial model predictive control technology. In: J. C. Kantor, C. E. Garcı́a, & B. Carnahan (Eds.), Fifth International Conference on Chemical Process Control, CACHE, AIChE, (pp. 232–256)."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB95",
+      "unstructured": "Rao, C. V., & Rawlings, J. B. (1998). Nonlinear moving horizon estimation. Preprints of international symposium on nonlinear model predictive control: Assessment and future directions, Monte Verità, Ascona, Switzerland (pp. 146–163)."
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB96",
+      "doi-asserted-by": "crossref",
+      "first-page": "723",
+      "DOI": "10.1023/A:1021711402723",
+      "article-title": "Application of interior-point methods to model predictive control",
+      "volume": "99",
+      "author": "Rao",
+      "year": "1998",
+      "journal-title": "Journal of Optimization Theory and Applications"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB97",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Rawlings, J. B., Meadows, E. S., & Muske, K. R. (1994). Nonlinear model predictive control: A tutorial and survey. ADCHEM’94 Proceedings, Kyoto, Japan (pp. 185–197).",
+      "DOI": "10.1016/B978-0-08-042229-9.50034-3"
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB98",
+      "doi-asserted-by": "crossref",
+      "first-page": "1512",
+      "DOI": "10.1109/9.241565",
+      "article-title": "Stability of constrained receding horizon control",
+      "volume": "AC-38",
+      "author": "Rawlings",
+      "year": "1993",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB99",
+      "unstructured": "Richalet, J., Rault, A., Testud, J. L., & Papon, J. (1976). Algorithmic control of industrial processes. Proceedings of the Fourth IFAC symposium on identification and system parameter estimation (pp. 1119–1167)."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB100",
+      "doi-asserted-by": "crossref",
+      "first-page": "413",
+      "DOI": "10.1016/0005-1098(78)90001-8",
+      "article-title": "Model predictive heuristic control: Applications to industrial processes",
+      "volume": "14",
+      "author": "Richalet",
+      "year": "1978",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB101",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ricker, N. L., Subrahmanian, T., & Sim, T. (1988). Case studies of model predictive control in pulp and paper production. Proceedings of the 1988 IFAC workshop on model based predictive control. Oxford: Pergamon Press (pp. 13–22).",
+      "DOI": "10.1016/B978-0-08-035735-5.50007-3"
+     },
+     {
+      "issue": "8",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB102",
+      "doi-asserted-by": "crossref",
+      "first-page": "2209",
+      "DOI": "10.1002/aic.690420811",
+      "article-title": "A moving horizon-based approach for least squares state estimation",
+      "volume": "42",
+      "author": "Robertson",
+      "year": "1996",
+      "journal-title": "A.I.Ch.E. Journal"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB103",
+      "unstructured": "Robertson, D., & Lee, J. (1996). Statistical interpretation of constrained moving horizon estimation. Proceedings of A.I.Ch.E annual meeting, Chicago, IL."
+     },
+     {
+      "issue": "1",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB104",
+      "doi-asserted-by": "crossref",
+      "first-page": "65",
+      "DOI": "10.1016/S0005-1098(97)00171-4",
+      "article-title": "A numerically robust state-space approach to stable-predictive control strategies",
+      "volume": "34",
+      "author": "Rossiter",
+      "year": "1998",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "8",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB105",
+      "doi-asserted-by": "crossref",
+      "first-page": "1136",
+      "DOI": "10.1109/9.704989",
+      "article-title": "Min-max feedback model predictive control for constrained linear systems",
+      "volume": "43",
+      "author": "Scokaert",
+      "year": "1998",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB106",
+      "doi-asserted-by": "crossref",
+      "first-page": "648",
+      "DOI": "10.1109/9.751369",
+      "article-title": "Suboptimal model predictive control (feasibility implies stability)",
+      "volume": "44",
+      "author": "Scokaert",
+      "year": "1999",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "8",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB107",
+      "doi-asserted-by": "crossref",
+      "first-page": "1163",
+      "DOI": "10.1109/9.704994",
+      "article-title": "Constrained linear quadratic regulation",
+      "volume": "43",
+      "author": "Scokaert",
+      "year": "1998",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "3",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB108",
+      "doi-asserted-by": "crossref",
+      "first-page": "463",
+      "DOI": "10.1016/S0005-1098(96)00213-0",
+      "article-title": "Discrete-time stability with perturbations: Applications to model predictive control",
+      "volume": "33",
+      "author": "Scokaert",
+      "year": "1997",
+      "journal-title": "Automatica"
+     },
+     {
+      "issue": "8",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB109",
+      "doi-asserted-by": "crossref",
+      "first-page": "1649",
+      "DOI": "10.1002/aic.690450805",
+      "article-title": "Feasibility issues in linear model predictive control",
+      "volume": "45",
+      "author": "Scokaert",
+      "year": "1999",
+      "journal-title": "A.I.Ch.E. Journal"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB110",
+      "unstructured": "Slupphaug, O. (1998). On robust constrained nonlinear control and hybrid control BMI and MPC based state-feedback schemes, Ph.D. Norwegian University of Science and Technology."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB111",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Slupphaug, O., & Foss, B. A. (1997). Model predictive control for a class of hybrid systems, Proceedings of European control conference, Brussels, Belgium.",
+      "DOI": "10.23919/ECC.1997.7082584"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB112",
+      "unstructured": "Soeterboek, R. (1992). Predictive control — a unified approach. Englewood Cliffs, NJ: Prentice-Hall."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB113",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Sznaier, M., & Damborg, M. J. (1987). Suboptimal control of linear systems with state and control inequality constraints, Proceedings of the 26th IEEE conference on decision and control, Los Angeles (pp. 761–762).",
+      "DOI": "10.1109/CDC.1987.272491"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB114",
+      "doi-asserted-by": "crossref",
+      "first-page": "521",
+      "DOI": "10.1016/0005-1098(90)90023-B",
+      "article-title": "Heuristically enhanced feedback control of constrained discrete-time linear systems",
+      "volume": "26",
+      "author": "Sznaier",
+      "year": "1990",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB115",
+      "doi-asserted-by": "crossref",
+      "first-page": "285",
+      "DOI": "10.1016/0167-6911(92)90058-Z",
+      "article-title": "Receding horizon revisited: An easy way to stabilize an LTV system",
+      "volume": "8",
+      "author": "Tadmor",
+      "year": "1992",
+      "journal-title": "Systems & Control Letters"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB116",
+      "doi-asserted-by": "crossref",
+      "first-page": "19",
+      "DOI": "10.1049/el:19750015",
+      "article-title": "Linear quadratic optimal estimation and control with receding horizon",
+      "volume": "11",
+      "author": "Thomas",
+      "year": "1975",
+      "journal-title": "Electronics Letters"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB117",
+      "doi-asserted-by": "crossref",
+      "unstructured": "van der Schaft, A. J. (1996). L2-gain and passivity techniques in nonlinear control. Berlin: Springer.",
+      "DOI": "10.1007/3-540-76074-1"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB118",
+      "doi-asserted-by": "crossref",
+      "first-page": "504",
+      "DOI": "10.1109/TAC.1980.1102376",
+      "article-title": "On the stabilization of nonlinear systems using state detection",
+      "volume": "25",
+      "author": "Vidyasagar",
+      "year": "1980",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     },
+     {
+      "issue": "9",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB119",
+      "doi-asserted-by": "crossref",
+      "first-page": "2083",
+      "DOI": "10.1002/aic.690410908",
+      "article-title": "Performance bounds for robust quadratic dynamic matrix control with end condition",
+      "volume": "41",
+      "author": "Vuthandam",
+      "year": "1995",
+      "journal-title": "A.I.Ch.E. Journal"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB120",
+      "unstructured": "Wright, S. J. (1997). Applying new optimization algorithms to model predictive control. In: J.C. Kantor, C.E. Garcı́a, B. Carnahan (Eds.), Fifth international conference on chemical process control, CACHE, AIChE (pp. 147–155)."
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB121",
+      "doi-asserted-by": "crossref",
+      "first-page": "875",
+      "DOI": "10.1080/00207179308923033",
+      "article-title": "Moving horizon control of nonlinear systems with input saturation, disturbances and plant uncertainty",
+      "volume": "58",
+      "author": "Yang",
+      "year": "1993",
+      "journal-title": "International Journal of Control"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB122",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Ydstie, B. E. (1984). Extended horizon adaptive control. Proceedings of the Ninth world congress of IFAC, Budapest, Hungary.",
+      "DOI": "10.1016/S1474-6670(17)61089-9"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB123",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Zheng, A. (1997). A computationally efficient nonlinear MPC algorithm. Proceedings of the American control conference, Albuquerque, NM (pp. 1623–1627).",
+      "DOI": "10.1109/ACC.1997.610858"
+     },
+     {
+      "key": "10.1016/S0005-1098(99)00214-9_BIB124",
+      "unstructured": "Zheng, A., & Morari, M. (1993). Robust stability of constrained model predictive control, Proceedings of the American control conference (pp. 379–383)."
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0005-1098(99)00214-9_BIB125",
+      "doi-asserted-by": "crossref",
+      "first-page": "1818",
+      "DOI": "10.1109/9.467664",
+      "article-title": "Stability of model predictive control with mixed constraints",
+      "volume": "40",
+      "author": "Zheng",
+      "year": "1995",
+      "journal-title": "IEEE Transactions on Automatic Control"
+     }
+    ],
+    "container-title": [
+     "Automatica"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0005109899002149?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0005109899002149?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2024,
+       1,
+       2
+      ]
+     ],
+     "date-time": "2024-01-02T01:38:29Z",
+     "timestamp": 1704159509000
+    },
+    "score": 39.10042,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0005109899002149"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2000,
+       6
+      ]
+     ]
+    },
+    "references-count": 125,
+    "journal-issue": {
+     "issue": "6",
+     "published-print": {
+      "date-parts": [
+       [
+        2000,
+        6
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0005109899002149"
+    ],
+    "URL": "https://doi.org/10.1016/s0005-1098(99)00214-9",
+    "ISSN": [
+     "0005-1098"
+    ],
+    "issn-type": [
+     {
+      "value": "0005-1098",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2000,
+       6
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       3
+      ]
+     ],
+     "date-time": "2026-12-03T16:12:33Z",
+     "timestamp": 1796314353939,
+     "version": "4.11.3"
+    },
+    "reference-count": 11,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         1999,
+         3,
+         1
+        ]
+       ],
+       "date-time": "1999-03-01T00:00:00Z",
+       "timestamp": 920246400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "IEEE Trans. Automat. Contr."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1999,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1109/9.751369",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2002,
+       8,
+       24
+      ]
+     ],
+     "date-time": "2002-08-24T20:40:30Z",
+     "timestamp": 1030221630000
+    },
+    "page": "648-654",
+    "source": "Crossref",
+    "is-referenced-by-count": 488,
+    "title": [
+     "Suboptimal model predictive control (feasibility implies stability)"
+    ],
+    "prefix": "10.1109",
+    "volume": "44",
+    "author": [
+     {
+      "given": "P.O.M.",
+      "family": "Scokaert",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "D.Q.",
+      "family": "Mayne",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "J.B.",
+      "family": "Rawlings",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9.262032"
+     },
+     {
+      "key": "ref3",
+      "first-page": "1",
+      "article-title": "adaptive control via nonconvex optimization",
+      "author": "staus",
+      "year": "1996",
+      "journal-title": "Nonconvex Optimization and Its Applications"
+     },
+     {
+      "key": "ref10",
+      "first-page": "229",
+      "article-title": "optimization in model based control",
+      "author": "mayne",
+      "year": "1995",
+      "journal-title": "Proc IFAC Symp Dynamics Contr Chemical Reactors Batch Processes (Dycord+ 95)"
+     },
+     {
+      "key": "ref6",
+      "first-page": "109",
+      "article-title": "infinite horizon linear quadratic control with constraints",
+      "volume": "m",
+      "author": "scokaert",
+      "year": "1996",
+      "journal-title": "Proc 13th IFAC Triennial World Congress"
+     },
+     {
+      "key": "ref11",
+      "first-page": "217",
+      "article-title": "nonlinear model predictive control: an assessment",
+      "author": "mayne",
+      "year": "1997",
+      "journal-title": "Proc 5th Int Conf Chemical Process Control CACHE"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9.241565"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9.83532"
+     },
+     {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0167-6911(96)00057-6"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9.57020"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0947-3580(96)70052-3"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/BF00938540"
+     }
+    ],
+    "container-title": [
+     "IEEE Transactions on Automatic Control"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx4/9/16228/00751369.pdf?arnumber=751369",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       11,
+       29
+      ]
+     ],
+     "date-time": "2021-11-29T20:16:42Z",
+     "timestamp": 1638217002000
+    },
+    "score": 38.21872,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/751369/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1999,
+       3
+      ]
+     ]
+    },
+    "references-count": 11,
+    "journal-issue": {
+     "issue": "3"
+    },
+    "URL": "https://doi.org/10.1109/9.751369",
+    "ISSN": [
+     "0018-9286"
+    ],
+    "issn-type": [
+     {
+      "value": "0018-9286",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1999,
+       3
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

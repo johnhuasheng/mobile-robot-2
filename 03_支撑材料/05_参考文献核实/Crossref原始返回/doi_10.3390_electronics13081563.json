@@ -1,0 +1,676 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     13
+    ]
+   ],
+   "date-time": "2026-11-13T11:21:03Z",
+   "timestamp": 1794568863877,
+   "version": "4.9.1"
+  },
+  "reference-count": 31,
+  "publisher": "MDPI AG",
+  "issue": "8",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       4,
+       19
+      ]
+     ],
+     "date-time": "2024-04-19T00:00:00Z",
+     "timestamp": 1713484800000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "61973234"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "61973234"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62203326"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62203326"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "20JCYBJC00180"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "20JCYBJC00180"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100006606",
+    "name": "Tianjin Natural Science Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "61973234"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "61973234"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100006606",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100006606",
+    "name": "Tianjin Natural Science Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "62203326"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "62203326"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100006606",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100006606",
+    "name": "Tianjin Natural Science Foundation",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "20JCYBJC00180"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "20JCYBJC00180"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100006606",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Electronics"
+  ],
+  "abstract": "<jats:p>In this paper, a trajectory tracking control strategy for low-speed car-like mobile robots (CLMRs) based on an extended state observer (ESO) and backstepping control is proposed to address the issue of trajectory tracking accuracy degradation caused by modeling errors and external disturbances. First, modeling errors and external disturbances are introduced into an ideal kinematic model of a CLMR, and a set of output equations is utilized to split the coupled, underdriven disturbance kinematic model into two mutually independent subsystems. Next, disturbances in the subsystems are estimated based on a linear ESO, and the convergence of the proposed observer is proved by the Lyapunov method. Finally, a controller with disturbance compensation is designed using backstepping control to complete the trajectory tracking task of CLMRs. Simulation and experimental results show the effectiveness of the proposed control scheme.</jats:p>",
+  "DOI": "10.3390/electronics13081563",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     4,
+     19
+    ]
+   ],
+   "date-time": "2024-04-19T08:44:31Z",
+   "timestamp": 1713516271000
+  },
+  "page": "1563",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 14,
+  "title": [
+   "Trajectory Tracking Control of Car-like Mobile Robots Based on Extended State Observer and Backstepping Control"
+  ],
+  "prefix": "10.3390",
+  "volume": "13",
+  "author": [
+   {
+    "given": "Changfu",
+    "family": "Zhu",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Control Science and Engineering, Tiangong University, Tianjin 300387, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Baoquan",
+    "family": "Li",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Control Science and Engineering, Tiangong University, Tianjin 300387, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Chenyang",
+    "family": "Zhao",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Control Science and Engineering, Tiangong University, Tianjin 300387, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Yixin",
+    "family": "Wang",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Control Science and Engineering, Tiangong University, Tianjin 300387, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1968",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     4,
+     19
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref_1",
+    "doi-asserted-by": "crossref",
+    "first-page": "143",
+    "DOI": "10.1016/j.rcim.2017.06.005",
+    "article-title": "Design and development of an inspection robotic system for indoor applications",
+    "volume": "49",
+    "author": "Rea",
+    "year": "2018",
+    "journal-title": "Robot. Comput.-Integr. Manuf."
+   },
+   {
+    "key": "ref_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "656",
+    "DOI": "10.1002/rob.21843",
+    "article-title": "Development and control of a military rescue robot for casualty extraction task",
+    "volume": "36",
+    "author": "Choi",
+    "year": "2019",
+    "journal-title": "J. Field Robot."
+   },
+   {
+    "key": "ref_3",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Harik, E.H., Guinand, F., and Geipel, J. (2023). A semi-autonomous multi-vehicle architecture for agricultural applications. Electronics, 12.",
+    "DOI": "10.3390/electronics12173552"
+   },
+   {
+    "key": "ref_4",
+    "doi-asserted-by": "crossref",
+    "first-page": "39",
+    "DOI": "10.1007/s10846-022-01630-3",
+    "article-title": "OptiOdom: A generic approach for odometry calibration of wheeled mobile robots",
+    "volume": "105",
+    "author": "Sousa",
+    "year": "2022",
+    "journal-title": "J. Intell. Robot. Syst."
+   },
+   {
+    "key": "ref_5",
+    "doi-asserted-by": "crossref",
+    "first-page": "103997",
+    "DOI": "10.1016/j.robot.2021.103997",
+    "article-title": "CL-MAPF: Multi-agent path finding for car-like robots with kinematic and spatiotemporal constraints",
+    "volume": "150",
+    "author": "Wen",
+    "year": "2022",
+    "journal-title": "Robot. Auton. Syst."
+   },
+   {
+    "key": "ref_6",
+    "doi-asserted-by": "crossref",
+    "first-page": "5837",
+    "DOI": "10.1109/TVT.2022.3163507",
+    "article-title": "A lateral and longitudinal dynamics control framework of autonomous vehicles based on multi-parameter joint estimation",
+    "volume": "71",
+    "author": "Qin",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Veh. Technol."
+   },
+   {
+    "key": "ref_7",
+    "doi-asserted-by": "crossref",
+    "first-page": "12489",
+    "DOI": "10.1109/TVT.2022.3195637",
+    "article-title": "Estimator-based turning control for unmanned ground vehicles: An anti-peak extended state observer approach",
+    "volume": "71",
+    "author": "Wang",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Veh. Technol."
+   },
+   {
+    "key": "ref_8",
+    "doi-asserted-by": "crossref",
+    "first-page": "5568",
+    "DOI": "10.1109/LRA.2023.3296351",
+    "article-title": "Global posture stabilization for the kinematic model of a rear-axle driven car-like mobile robot considering obstacle avoidance",
+    "volume": "8",
+    "author": "Yan",
+    "year": "2023",
+    "journal-title": "IEEE Robot. Autom. Lett."
+   },
+   {
+    "key": "ref_9",
+    "first-page": "272",
+    "article-title": "Adaptive fuzzy sliding-mode control of dynamic model based car-like mobile robot",
+    "volume": "11",
+    "author": "Yeh",
+    "year": "2009",
+    "journal-title": "Int. J. Fuzzy Syst."
+   },
+   {
+    "key": "ref_10",
+    "doi-asserted-by": "crossref",
+    "first-page": "103965",
+    "DOI": "10.1016/j.robot.2021.103965",
+    "article-title": "Nonlinear ESO-based tracking control for warehouse mobile robots with detachable loads",
+    "volume": "149",
+    "author": "Li",
+    "year": "2022",
+    "journal-title": "Robot. Auton. Syst."
+   },
+   {
+    "key": "ref_11",
+    "doi-asserted-by": "crossref",
+    "first-page": "2071",
+    "DOI": "10.1109/TSMC.2017.2777897",
+    "article-title": "Acceleration-level pseudo-dynamic visual servoing of mobile robots with backstepping and dynamic surface control",
+    "volume": "49",
+    "author": "Zhang",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Syst. Man Cybern. Syst."
+   },
+   {
+    "key": "ref_12",
+    "doi-asserted-by": "crossref",
+    "first-page": "48",
+    "DOI": "10.1109/TITS.2019.2892926",
+    "article-title": "Design, analysis, and experiments of preview path tracking control for autonomous vehicles",
+    "volume": "21",
+    "author": "Xu",
+    "year": "2020",
+    "journal-title": "IEEE Trans. Intell. Transp. Syst."
+   },
+   {
+    "key": "ref_13",
+    "doi-asserted-by": "crossref",
+    "first-page": "105074",
+    "DOI": "10.1016/j.conengprac.2022.105074",
+    "article-title": "Towards longitudinal and lateral coupling control of autonomous vehicles using offset free MPC",
+    "volume": "121",
+    "author": "Ge",
+    "year": "2022",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_14",
+    "doi-asserted-by": "crossref",
+    "first-page": "1368",
+    "DOI": "10.1109/TIV.2022.3186280",
+    "article-title": "Trajectory tracking of autonomous vehicle: A differential flatness approach with disturbance-observer-based control",
+    "volume": "8",
+    "author": "Wang",
+    "year": "2023",
+    "journal-title": "IEEE Trans. Intell. Veh."
+   },
+   {
+    "key": "ref_15",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Kong, J., Pfeiffer, M., Schildbach, G., and Borrelli, F. (July, January 28). Kinematic and dynamic vehicle models for autonomous driving control design. Proceedings of the 2015 IEEE Intelligent Vehicles Symposium (IV), Seoul, Republic of Korea.",
+    "DOI": "10.1109/IVS.2015.7225830"
+   },
+   {
+    "key": "ref_16",
+    "doi-asserted-by": "crossref",
+    "first-page": "2539",
+    "DOI": "10.1002/asjc.2980",
+    "article-title": "Lateral control for autonomous wheeled vehicles: A technical review",
+    "volume": "25",
+    "author": "Kebbati",
+    "year": "2023",
+    "journal-title": "Asian J. Control"
+   },
+   {
+    "key": "ref_17",
+    "doi-asserted-by": "crossref",
+    "first-page": "646",
+    "DOI": "10.1049/itr2.12051",
+    "article-title": "Review and performance evaluation of path tracking controllers of autonomous vehicles",
+    "volume": "15",
+    "author": "Rokonuzzaman",
+    "year": "2021",
+    "journal-title": "IET Intell. Transp. Syst."
+   },
+   {
+    "key": "ref_18",
+    "doi-asserted-by": "crossref",
+    "first-page": "63",
+    "DOI": "10.1017/S0263574713000623",
+    "article-title": "Experimental tests of a sliding mode controller for trajectory tracking of a car-like mobile robot",
+    "volume": "32",
+    "author": "Hamerlain",
+    "year": "2014",
+    "journal-title": "Robotica"
+   },
+   {
+    "key": "ref_19",
+    "doi-asserted-by": "crossref",
+    "first-page": "709",
+    "DOI": "10.1177/09544070211022904",
+    "article-title": "A practical trajectory tracking control of autonomous vehicles using linear time-varying MPC method",
+    "volume": "236",
+    "author": "Pang",
+    "year": "2021",
+    "journal-title": "Proc. Inst. Mech. Eng. D J. Automob. Eng."
+   },
+   {
+    "key": "ref_20",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Dighe, Y., Kim, Y., Rajguru, S., Turkar, Y., Singh, T., and Dantu, K. (2023, January 1–5). Kinematics-only differential flatness based trajectory tracking for autonomous racing. Proceedings of the 2023 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS), Detroit, MI, USA.",
+    "DOI": "10.1109/IROS55552.2023.10341603"
+   },
+   {
+    "key": "ref_21",
+    "doi-asserted-by": "crossref",
+    "first-page": "1457",
+    "DOI": "10.1016/j.conengprac.2008.04.003",
+    "article-title": "Backstepping control of a vehicle with active suspensions",
+    "volume": "16",
+    "author": "Yagiz",
+    "year": "2008",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_22",
+    "doi-asserted-by": "crossref",
+    "first-page": "105633",
+    "DOI": "10.1016/j.conengprac.2023.105633",
+    "article-title": "Compensation function observer-based model-compensation backstepping control and application in anti-inference of quadrotor UAV",
+    "volume": "140",
+    "author": "Qi",
+    "year": "2023",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_23",
+    "doi-asserted-by": "crossref",
+    "first-page": "2801",
+    "DOI": "10.1109/TIE.2021.3068672",
+    "article-title": "Adaptive trajectory tracking for car-like vehicles with input constraints",
+    "volume": "69",
+    "author": "Hu",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Ind. Electron."
+   },
+   {
+    "key": "ref_24",
+    "doi-asserted-by": "crossref",
+    "first-page": "372",
+    "DOI": "10.1016/j.isatra.2023.07.037",
+    "article-title": "Trajectory tracking nonlinear H∞ controller for wheeled mobile robots with disturbances observer",
+    "volume": "142",
+    "author": "Aguilar",
+    "year": "2023",
+    "journal-title": "ISA Trans."
+   },
+   {
+    "key": "ref_25",
+    "doi-asserted-by": "crossref",
+    "first-page": "6785",
+    "DOI": "10.1109/TIE.2017.2694410",
+    "article-title": "Extended state observer-based integral sliding mode control for an underwater robot with unknown disturbances and uncertain nonlinearities",
+    "volume": "64",
+    "author": "Cui",
+    "year": "2017",
+    "journal-title": "IEEE Trans. Ind. Electron."
+   },
+   {
+    "key": "ref_26",
+    "doi-asserted-by": "crossref",
+    "first-page": "900",
+    "DOI": "10.1109/TIE.2008.2011621",
+    "article-title": "From PID to active disturbance rejection control",
+    "volume": "56",
+    "author": "Han",
+    "year": "2009",
+    "journal-title": "IEEE Trans. Ind. Electron."
+   },
+   {
+    "key": "ref_27",
+    "unstructured": "Gao, Z. (2003, January 4–6). Scaling and bandwidth-parameterization based controller tuning. Proceedings of the 2003 American Control Conference(ACC), Denver, CO, USA."
+   },
+   {
+    "key": "ref_28",
+    "doi-asserted-by": "crossref",
+    "first-page": "104731",
+    "DOI": "10.1016/j.conengprac.2021.104731",
+    "article-title": "Composite nonlinear extended state observer and its application to unmanned ground vehicles",
+    "volume": "109",
+    "author": "Wang",
+    "year": "2021",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_29",
+    "doi-asserted-by": "crossref",
+    "first-page": "1473",
+    "DOI": "10.1007/s11071-022-07685-z",
+    "article-title": "On fast finite-time extended state observer and its application to wheeled mobile robots",
+    "volume": "110",
+    "author": "Chang",
+    "year": "2022",
+    "journal-title": "Nonlinear Dyn."
+   },
+   {
+    "key": "ref_30",
+    "doi-asserted-by": "crossref",
+    "first-page": "273",
+    "DOI": "10.1016/j.isatra.2021.12.039",
+    "article-title": "Practical fixed-time trajectory tracking control of constrained wheeled mobile robots with kinematic disturbances",
+    "volume": "129",
+    "author": "Lu",
+    "year": "2022",
+    "journal-title": "ISA Trans."
+   },
+   {
+    "key": "ref_31",
+    "doi-asserted-by": "crossref",
+    "first-page": "739",
+    "DOI": "10.1109/LCSYS.2022.3224680",
+    "article-title": "On the design of control invariant regions for feedback linearized car-like vehicles",
+    "volume": "7",
+    "author": "Tiriolo",
+    "year": "2023",
+    "journal-title": "IEEE Control Syst. Lett."
+   }
+  ],
+  "container-title": [
+   "Electronics"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2079-9292/13/8/1563/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     10
+    ]
+   ],
+   "date-time": "2025-10-10T14:31:02Z",
+   "timestamp": 1760106662000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.mdpi.com/2079-9292/13/8/1563"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     4,
+     19
+    ]
+   ]
+  },
+  "references-count": 31,
+  "journal-issue": {
+   "issue": "8",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      4
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "electronics13081563"
+  ],
+  "URL": "https://doi.org/10.3390/electronics13081563",
+  "relation": {},
+  "ISSN": [
+   "2079-9292"
+  ],
+  "issn-type": [
+   {
+    "value": "2079-9292",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     4,
+     19
+    ]
+   ]
+  }
+ }
+}

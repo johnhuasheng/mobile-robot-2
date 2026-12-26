@@ -1,0 +1,614 @@
+{
+ "status": "ok",
+ "message-type": "work",
+ "message-version": "1.0.0",
+ "message": {
+  "indexed": {
+   "date-parts": [
+    [
+     2026,
+     11,
+     19
+    ]
+   ],
+   "date-time": "2026-11-19T01:55:59Z",
+   "timestamp": 1795053359033,
+   "version": "4.10.2"
+  },
+  "reference-count": 33,
+  "publisher": "MDPI AG",
+  "issue": "2",
+  "license": [
+   {
+    "start": {
+     "date-parts": [
+      [
+       2024,
+       2,
+       16
+      ]
+     ],
+     "date-time": "2024-02-16T00:00:00Z",
+     "timestamp": 1708041600000
+    },
+    "content-version": "vor",
+    "delay-in-days": 0,
+    "URL": "https://creativecommons.org/licenses/by/4.0/"
+   }
+  ],
+  "funder": [
+   {
+    "name": "Jiangsu Provincial Science and Technology Project",
+    "award": [
+     "BE2021006-3"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "BE2021006-3"
+      ]
+     }
+    ]
+   },
+   {
+    "name": "Jiangsu Provincial Science and Technology Project",
+    "award": [
+     "52275123"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "52275123"
+      ]
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "BE2021006-3"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "BE2021006-3"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   },
+   {
+    "DOI": "10.13039/501100001809",
+    "name": "National Natural Science Foundation of China",
+    "doi-asserted-by": "publisher",
+    "award": [
+     "52275123"
+    ],
+    "award-info": [
+     {
+      "award-number": [
+       "52275123"
+      ]
+     }
+    ],
+    "id": [
+     {
+      "id": "10.13039/501100001809",
+      "id-type": "DOI",
+      "asserted-by": "publisher"
+     }
+    ]
+   }
+  ],
+  "content-domain": {
+   "domain": [],
+   "crossmark-restriction": false
+  },
+  "short-container-title": [
+   "Actuators"
+  ],
+  "abstract": "<jats:p>In order to achieve multi-objective chassis coordination control for 4WID-4WIS (four-wheel independent drive–four-wheel independent steering) electric vehicles, this paper proposes a coordinated control strategy based on the extension dynamic stability domain. The strategy aims to improve trajectory tracking performance, handling stability, and economy. Firstly, expert PID and model predictive control (MPC) are used to achieve longitudinal speed tracking and lateral path tracking, respectively. Then, a sliding mode controller is designed to calculate the expected yaw moment based on the desired vehicle states. The extension theory is applied to construct the extension dynamic stability domain, taking into account the linear response characteristics of the vehicle. Different coordinated allocation strategies are devised within various extension domains, providing control targets for direct yaw moment control (DYC) and active rear steering (ARS). Additionally, a compound torque distribution strategy is formulated to optimize driving efficiency and tire adhesion rate, considering the vehicle’s economy and stability requirements. The optimal wheel torque is calculated based on this strategy. Simulation tests using the CarSim/Simulink co-simulation platform are conducted under slalom test and double-lane change to validate the control strategy. The test results demonstrate that the proposed control strategy not only achieves good trajectory tracking performance but also enhances handling stability and economy during driving.</jats:p>",
+  "DOI": "10.3390/act13020077",
+  "type": "journal-article",
+  "created": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     16
+    ]
+   ],
+   "date-time": "2024-02-16T03:37:27Z",
+   "timestamp": 1708054647000
+  },
+  "page": "77",
+  "update-policy": "https://doi.org/10.3390/mdpi_crossmark_policy",
+  "source": "Crossref",
+  "is-referenced-by-count": 16,
+  "title": [
+   "Coordinated Control for the Trajectory Tracking of Four-Wheel Independent Drive–Four-Wheel Independent Steering Electric Vehicles Based on the Extension Dynamic Stability Domain"
+  ],
+  "prefix": "10.3390",
+  "volume": "13",
+  "author": [
+   {
+    "ORCID": "https://orcid.org/0009-0008-4421-3610",
+    "authenticated-orcid": false,
+    "given": "Yiran",
+    "family": "Qiao",
+    "sequence": "first",
+    "affiliation": [
+     {
+      "name": "School of Automotive Studies, Tongji University, Shanghai 201804, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Xinbo",
+    "family": "Chen",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "School of Automotive Studies, Tongji University, Shanghai 201804, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   },
+   {
+    "given": "Dongxiao",
+    "family": "Yin",
+    "sequence": "additional",
+    "affiliation": [
+     {
+      "name": "Tongji Automobile Design and Research Institute Co., Ltd., Shanghai 201804, China"
+     }
+    ],
+    "role": [
+     {
+      "vocabulary": "crossref",
+      "role": "author"
+     }
+    ]
+   }
+  ],
+  "member": "1968",
+  "published-online": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     16
+    ]
+   ]
+  },
+  "reference": [
+   {
+    "key": "ref_1",
+    "doi-asserted-by": "crossref",
+    "unstructured": "He, S.W., Fan, X.B., Wang, Q.W., Chen, X.B., and Zhu, S.W. (2022). Review on Torque Distribution Scheme of Four-Wheel In-Wheel Motor Electric Vehicle. Machines, 10.",
+    "DOI": "10.3390/machines10080619"
+   },
+   {
+    "key": "ref_2",
+    "doi-asserted-by": "crossref",
+    "first-page": "115",
+    "DOI": "10.4271/10-06-02-0008",
+    "article-title": "Active Safety Control of X-by-Wire Electric Vehicles: A Survey",
+    "volume": "6",
+    "author": "Peng",
+    "year": "2022",
+    "journal-title": "SAE Int. J. Veh. Dyn. Stab. NVH"
+   },
+   {
+    "key": "ref_3",
+    "doi-asserted-by": "crossref",
+    "first-page": "42",
+    "DOI": "10.1186/s10033-021-00555-6",
+    "article-title": "Chassis Coordinated Control for Full X-by-Wire Vehicles—A Review",
+    "volume": "34",
+    "author": "Zhang",
+    "year": "2021",
+    "journal-title": "Chin. J. Mech. Eng."
+   },
+   {
+    "key": "ref_4",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Hang, P., and Chen, X.B. (2021). Towards Autonomous Driving: Review and Perspectives on Configuration and Control of Four-Wheel Independent Drive/Steering Electric Vehicles. Actuators, 10.",
+    "DOI": "10.3390/act10080184"
+   },
+   {
+    "key": "ref_5",
+    "doi-asserted-by": "crossref",
+    "first-page": "215",
+    "DOI": "10.1080/00423114.2014.991331",
+    "article-title": "A novel integrated chassis controller for full drive-by-wire vehicles",
+    "volume": "53",
+    "author": "Song",
+    "year": "2015",
+    "journal-title": "Veh. Syst. Dyn."
+   },
+   {
+    "key": "ref_6",
+    "doi-asserted-by": "crossref",
+    "first-page": "35",
+    "DOI": "10.4271/10-06-01-0003",
+    "article-title": "Comparative Study on Bifurcation and Stability Control of Vehicle Lateral Dynamics",
+    "volume": "6",
+    "author": "Lai",
+    "year": "2022",
+    "journal-title": "SAE Int. J. Veh. Dyn. Stab. NVH"
+   },
+   {
+    "key": "ref_7",
+    "doi-asserted-by": "crossref",
+    "first-page": "9604",
+    "DOI": "10.1109/TVT.2019.2935617",
+    "article-title": "Torque Coordinated Control of Four In-Wheel Motor Independent-Drive Vehicles With Consideration of the Safety and Economy",
+    "volume": "68",
+    "author": "Peng",
+    "year": "2019",
+    "journal-title": "IEEE Trans. Veh. Technol."
+   },
+   {
+    "key": "ref_8",
+    "doi-asserted-by": "crossref",
+    "first-page": "135595",
+    "DOI": "10.1109/ACCESS.2019.2941914",
+    "article-title": "Dynamic Switch Control of Steering Modes for Four Wheel Independent Steering Rescue Vehicle",
+    "volume": "7",
+    "author": "Xu",
+    "year": "2019",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "key": "ref_9",
+    "doi-asserted-by": "crossref",
+    "first-page": "3011",
+    "DOI": "10.1177/0954407020928827",
+    "article-title": "Fault-tolerant control based on 2D game for independent driving electric vehicle suffering actuator failures",
+    "volume": "234",
+    "author": "Zhang",
+    "year": "2020",
+    "journal-title": "Proc. Inst. Mech. Eng. Part D J. Automob. Eng."
+   },
+   {
+    "key": "ref_10",
+    "doi-asserted-by": "crossref",
+    "first-page": "104779",
+    "DOI": "10.1016/j.conengprac.2021.104779",
+    "article-title": "Wheel torque distribution optimization of four-wheel independent-drive electric vehicle for energy efficient driving",
+    "volume": "110",
+    "author": "Wang",
+    "year": "2021",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_11",
+    "doi-asserted-by": "crossref",
+    "first-page": "281",
+    "DOI": "10.1007/s42154-023-00219-2",
+    "article-title": "Safe, Efficient and Socially-Compatible Decision of Automated Vehicles: A Case Study of Unsignalized Intersection Driving",
+    "volume": "6",
+    "author": "Li",
+    "year": "2023",
+    "journal-title": "Automot. Innov."
+   },
+   {
+    "key": "ref_12",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Zhang, X., Li, J., Ma, Z., Chen, D., and Zhou, X. (2023). Lateral Trajectory Tracking of Self-Driving Vehicles Based on Sliding Mode and Fractional-Order Proportional-Integral-Derivative Control. Actuators, 13.",
+    "DOI": "10.3390/act13010007"
+   },
+   {
+    "key": "ref_13",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Liu, K., Wen, G., Fu, Y., and Wang, H. (2023). A Hierarchical Lane-Changing Trajectory Planning Method Based on the Least Action Principle. Actuators, 13.",
+    "DOI": "10.3390/act13010010"
+   },
+   {
+    "key": "ref_14",
+    "doi-asserted-by": "crossref",
+    "first-page": "311",
+    "DOI": "10.1007/s42154-022-00187-z",
+    "article-title": "Integrated Path-Following and Fault-Tolerant Control for Four-Wheel Independent-Driving Electric Vehicles",
+    "volume": "5",
+    "author": "Tong",
+    "year": "2022",
+    "journal-title": "Automot. Innov."
+   },
+   {
+    "key": "ref_15",
+    "doi-asserted-by": "crossref",
+    "first-page": "1338",
+    "DOI": "10.1109/TTE.2021.3100843",
+    "article-title": "Active Safety Control of Automated Electric Vehicles at Driving Limits: A Tube-Based MPC Approach",
+    "volume": "8",
+    "author": "Hang",
+    "year": "2022",
+    "journal-title": "IEEE Trans. Transp. Electrif."
+   },
+   {
+    "key": "ref_16",
+    "doi-asserted-by": "crossref",
+    "first-page": "453",
+    "DOI": "10.1007/s42154-022-00202-3",
+    "article-title": "Real-Time Predictive Control of Path Following to Stabilize Autonomous Electric Vehicles Under Extreme Drive Conditions",
+    "volume": "5",
+    "author": "Guo",
+    "year": "2022",
+    "journal-title": "Automot. Innov."
+   },
+   {
+    "key": "ref_17",
+    "doi-asserted-by": "crossref",
+    "first-page": "98",
+    "DOI": "10.1049/iet-its.2018.5095",
+    "article-title": "Integrated model predictive and torque vectoring control for path tracking of 4-wheel-driven autonomous vehicles",
+    "volume": "13",
+    "author": "Ren",
+    "year": "2019",
+    "journal-title": "IET Intell. Transp. Syst."
+   },
+   {
+    "key": "ref_18",
+    "doi-asserted-by": "crossref",
+    "first-page": "4033",
+    "DOI": "10.1109/TVT.2015.2472975",
+    "article-title": "Output Constraint Control on Path Following of Four-Wheel Independently Actuated Autonomous Ground Vehicles",
+    "volume": "65",
+    "author": "Hu",
+    "year": "2016",
+    "journal-title": "IEEE Trans. Veh. Technol."
+   },
+   {
+    "key": "ref_19",
+    "doi-asserted-by": "crossref",
+    "first-page": "268",
+    "DOI": "10.1080/00423114.2016.1256489",
+    "article-title": "Integrated control of ground vehicles dynamics via advanced terminal sliding mode control",
+    "volume": "55",
+    "author": "Mousavinejad",
+    "year": "2017",
+    "journal-title": "Veh. Syst. Dyn."
+   },
+   {
+    "key": "ref_20",
+    "doi-asserted-by": "crossref",
+    "first-page": "513",
+    "DOI": "10.1016/j.isatra.2018.05.019",
+    "article-title": "A novel technique for optimal integration of active steering and differential braking with estimation to improve vehicle directional stability",
+    "volume": "80",
+    "author": "Mirzaeinejad",
+    "year": "2018",
+    "journal-title": "ISA Trans."
+   },
+   {
+    "key": "ref_21",
+    "doi-asserted-by": "crossref",
+    "first-page": "1179",
+    "DOI": "10.2991/ijcis.2011.4.6.9",
+    "article-title": "Phase Plane Analysis for Vehicle Handling and Stability",
+    "volume": "4",
+    "author": "Zhang",
+    "year": "2011",
+    "journal-title": "Int. J. Comput. Intell. Syst."
+   },
+   {
+    "key": "ref_22",
+    "doi-asserted-by": "crossref",
+    "first-page": "1711",
+    "DOI": "10.1080/00423114.2019.1645343",
+    "article-title": "Integrated lateral control for 4WID/4WIS vehicle in high-speed condition considering the magnitude of steering",
+    "volume": "58",
+    "author": "Liang",
+    "year": "2019",
+    "journal-title": "Veh. Syst. Dyn."
+   },
+   {
+    "key": "ref_23",
+    "doi-asserted-by": "crossref",
+    "first-page": "124077",
+    "DOI": "10.1109/ACCESS.2019.2937904",
+    "article-title": "Integrated Control With DYC and DSS for 4WID Electric Vehicles",
+    "volume": "7",
+    "author": "Tian",
+    "year": "2019",
+    "journal-title": "IEEE Access"
+   },
+   {
+    "key": "ref_24",
+    "doi-asserted-by": "crossref",
+    "first-page": "104504",
+    "DOI": "10.1016/j.conengprac.2020.104504",
+    "article-title": "Extension coordinated control of four wheel independent drive electric vehicles by AFS and DYC",
+    "volume": "101",
+    "author": "Chen",
+    "year": "2020",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_25",
+    "doi-asserted-by": "crossref",
+    "first-page": "105583",
+    "DOI": "10.1016/j.conengprac.2023.105583",
+    "article-title": "Extension coordinated control of distributed-driven electric vehicles based on evolutionary game theory",
+    "volume": "137",
+    "author": "Zheng",
+    "year": "2023",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_26",
+    "doi-asserted-by": "crossref",
+    "first-page": "1",
+    "DOI": "10.1504/IJVD.2018.098265",
+    "article-title": "Trajectory tracking control of four wheel steering under high speed emergency obstacle avoidance",
+    "volume": "77",
+    "author": "Liu",
+    "year": "2018",
+    "journal-title": "Int. J. Veh. Des."
+   },
+   {
+    "key": "ref_27",
+    "doi-asserted-by": "crossref",
+    "first-page": "259",
+    "DOI": "10.4271/10-05-03-0018",
+    "article-title": "Analysis of the Effect of Inflation Pressure on Vehicle Handling and Stability under Combined Slip Conditions Based on the UniTire Model",
+    "volume": "5",
+    "author": "Xu",
+    "year": "2021",
+    "journal-title": "SAE Int. J. Veh. Dyn. Stab. NVH"
+   },
+   {
+    "key": "ref_28",
+    "unstructured": "Yu, Z., and Wang, J. (2017, January 24–26). Automatic Vehicle Trajectory Tracking Control with Self-calibration of Nonlinear Tire Force Function. Proceedings of the 2017 American Control Conference (ACC), Seattle, WA, USA."
+   },
+   {
+    "key": "ref_29",
+    "doi-asserted-by": "crossref",
+    "first-page": "261",
+    "DOI": "10.1080/00423114.2013.874563",
+    "article-title": "Combined longitudinal and lateral control for automated vehicle guidance",
+    "volume": "52",
+    "author": "Attia",
+    "year": "2014",
+    "journal-title": "Veh. Syst. Dyn."
+   },
+   {
+    "key": "ref_30",
+    "doi-asserted-by": "crossref",
+    "unstructured": "Qiao, Y.R., Chen, X.B., and Liu, Z. (2023). Trajectory Tracking Coordinated Control of 4WID-4WIS Electric Vehicle Considering Energy Consumption Economy Based on Pose Sensors. Sensors, 23.",
+    "DOI": "10.3390/s23125496"
+   },
+   {
+    "key": "ref_31",
+    "doi-asserted-by": "crossref",
+    "first-page": "553",
+    "DOI": "10.1080/00423114.2017.1395465",
+    "article-title": "Intervention criterion and control research for active front steering with consideration of road adhesion",
+    "volume": "56",
+    "author": "Wu",
+    "year": "2018",
+    "journal-title": "Veh. Syst. Dyn."
+   },
+   {
+    "key": "ref_32",
+    "doi-asserted-by": "crossref",
+    "first-page": "22",
+    "DOI": "10.1016/j.conengprac.2015.12.012",
+    "article-title": "Integrated torque vectoring and power management framework for electric vehicles",
+    "volume": "48",
+    "author": "Wong",
+    "year": "2016",
+    "journal-title": "Control Eng. Pract."
+   },
+   {
+    "key": "ref_33",
+    "doi-asserted-by": "crossref",
+    "first-page": "153",
+    "DOI": "10.1016/j.chemolab.2015.08.020",
+    "article-title": "Particle swarm optimization (PSO). A tutorial",
+    "volume": "149",
+    "author": "Marini",
+    "year": "2015",
+    "journal-title": "Chemom. Intell. Lab. Syst."
+   }
+  ],
+  "container-title": [
+   "Actuators"
+  ],
+  "original-title": [],
+  "language": "en",
+  "link": [
+   {
+    "URL": "https://www.mdpi.com/2076-0825/13/2/77/pdf",
+    "content-type": "unspecified",
+    "content-version": "vor",
+    "intended-application": "similarity-checking"
+   }
+  ],
+  "deposited": {
+   "date-parts": [
+    [
+     2025,
+     10,
+     10
+    ]
+   ],
+   "date-time": "2025-10-10T14:00:28Z",
+   "timestamp": 1760104828000
+  },
+  "score": 1,
+  "resource": {
+   "primary": {
+    "URL": "https://www.mdpi.com/2076-0825/13/2/77"
+   }
+  },
+  "subtitle": [],
+  "short-title": [],
+  "issued": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     16
+    ]
+   ]
+  },
+  "references-count": 33,
+  "journal-issue": {
+   "issue": "2",
+   "published-online": {
+    "date-parts": [
+     [
+      2024,
+      2
+     ]
+    ]
+   }
+  },
+  "alternative-id": [
+   "act13020077"
+  ],
+  "URL": "https://doi.org/10.3390/act13020077",
+  "relation": {},
+  "ISSN": [
+   "2076-0825"
+  ],
+  "issn-type": [
+   {
+    "value": "2076-0825",
+    "type": "electronic"
+   }
+  ],
+  "subject": [],
+  "published": {
+   "date-parts": [
+    [
+     2024,
+     2,
+     16
+    ]
+   ]
+  }
+ }
+}

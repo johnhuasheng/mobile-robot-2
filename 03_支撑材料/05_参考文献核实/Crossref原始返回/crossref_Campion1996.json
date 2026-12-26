@@ -1,0 +1,781 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 6243283,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       19
+      ]
+     ],
+     "date-time": "2026-11-19T01:44:08Z",
+     "timestamp": 1795052648265,
+     "version": "4.10.2"
+    },
+    "reference-count": 8,
+    "publisher": "IEEE Comput. Soc. Press",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "DOI": "10.1109/robot.1993.292023",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2002,
+       12,
+       30
+      ]
+     ],
+     "date-time": "2002-12-30T18:29:25Z",
+     "timestamp": 1041272965000
+    },
+    "page": "462-469",
+    "source": "Crossref",
+    "is-referenced-by-count": 46,
+    "title": [
+     "Structural properties and classification of kinematic and dynamic models of wheeled mobile robots"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "G.",
+      "family": "Campion",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Bastin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "B.",
+      "family": "D'Andrea-Novel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref4",
+      "first-page": "106",
+      "article-title": "Controllability and state feedback stabilization of nonholonomic mechanical systems",
+      "author": "campion",
+      "year": "1990",
+      "journal-title": "Advanced Robot Control"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1991.131747"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/027836498900800502"
+     },
+     {
+      "key": "ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/rob.4620040209"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-4612-4484-4_53"
+     },
+     {
+      "key": "ref7",
+      "article-title": "Modelling and control of wheeled mobile robots",
+      "author": "campion",
+      "year": "1992",
+      "journal-title": "Lecture notes of the Summer School on \"Theory of robot control"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1992.220330"
+     },
+     {
+      "key": "ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1987.1087767"
+     }
+    ],
+    "event": {
+     "name": "[1993] IEEE International Conference on Robotics and Automation",
+     "location": "Atlanta, GA, USA"
+    },
+    "container-title": [
+     "[1993] Proceedings IEEE International Conference on Robotics and Automation"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx2/904/7227/00292023.pdf?arnumber=292023",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2017,
+       3,
+       9
+      ]
+     ],
+     "date-time": "2017-03-09T00:02:13Z",
+     "timestamp": 1489017733000
+    },
+    "score": 58.065987,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/292023/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "references-count": 8,
+    "URL": "https://doi.org/10.1109/robot.1993.292023"
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       30
+      ]
+     ],
+     "date-time": "2026-11-30T15:13:27Z",
+     "timestamp": 1796051607838,
+     "version": "4.11.3"
+    },
+    "reference-count": 27,
+    "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+    "issue": "1",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         1996,
+         1,
+         1
+        ]
+       ],
+       "date-time": "1996-01-01T00:00:00Z",
+       "timestamp": 820454400000
+      },
+      "content-version": "vor",
+      "delay-in-days": 0,
+      "URL": "https://ieeexplore.ieee.org/Xplorehelp/downloads/license-information/IEEE.html"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "IEEE Trans. Robot. Automat."
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1996
+      ]
+     ]
+    },
+    "DOI": "10.1109/70.481750",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2002,
+       8,
+       24
+      ]
+     ],
+     "date-time": "2002-08-24T15:16:32Z",
+     "timestamp": 1030202192000
+    },
+    "page": "47-62",
+    "source": "Crossref",
+    "is-referenced-by-count": 927,
+    "title": [
+     "Structural properties and classification of kinematic and dynamic models of wheeled mobile robots"
+    ],
+    "prefix": "10.1109",
+    "volume": "12",
+    "author": [
+     {
+      "given": "G.",
+      "family": "Campion",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "G.",
+      "family": "Bastin",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "B.",
+      "family": "Dandrea-Novel",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1992.220330"
+     },
+     {
+      "key": "ref11",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1991.131747"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/rob.4620040209"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/027836498900800502"
+     },
+     {
+      "key": "ref14",
+      "first-page": "7",
+      "article-title": "ein hendenleben, (or, a hero's life)",
+      "volume": "5",
+      "author": "helmers",
+      "year": "1983",
+      "journal-title": "Robotics Age"
+     },
+     {
+      "key": "ref15",
+      "first-page": "20",
+      "article-title": "avatar: a home built robot",
+      "volume": "4",
+      "author": "balmer",
+      "year": "1988",
+      "journal-title": "Robotics Age"
+     },
+     {
+      "key": "ref16",
+      "first-page": "26",
+      "article-title": "rethinking robot mobility",
+      "volume": "7",
+      "author": "holland",
+      "year": "1988",
+      "journal-title": "Robotics Age"
+     },
+     {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-1-4757-2101-0"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-662-02581-9"
+     },
+     {
+      "key": "ref19",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0167-6911(86)90130-1"
+     },
+     {
+      "key": "ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ICAR.1991.240420"
+     },
+     {
+      "key": "ref27",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CDC.1991.261553"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/CDC.1991.261398"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9.277235"
+     },
+     {
+      "key": "ref5",
+      "first-page": "ii 212–215",
+      "article-title": "fuzzy-tuned state-feedback control of a nonholonomic mobile robot",
+      "author": "badreddin",
+      "year": "1993",
+      "journal-title": "IFAC World Congr"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1992.220323"
+     },
+     {
+      "key": "ref7",
+      "first-page": "1518",
+      "article-title": "flatness and motion planning: the car with n trailers",
+      "author": "rouchon",
+      "year": "0",
+      "journal-title": "Proc European Control Conf 93"
+     },
+     {
+      "key": "ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1991.131748"
+     },
+     {
+      "key": "ref9",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1987.1087767"
+     },
+     {
+      "key": "ref1",
+      "first-page": "531",
+      "article-title": "on adaptive linearizing control of omnidirectional mobile robots",
+      "volume": "2",
+      "author": "bastin",
+      "year": "0",
+      "journal-title": "Proc MTNS 89"
+     },
+     {
+      "key": "ref20",
+      "author": "martin",
+      "year": "1992",
+      "journal-title": "Contribution a&#x0060 l e&#x00B4 tude des syste&#x0060 mes diffe&#x00B4 rentiellement plats"
+     },
+     {
+      "key": "ref22",
+      "first-page": "181",
+      "article-title": "asymptotic stability and feedback stabilization",
+      "author": "brockett",
+      "year": "1983",
+      "journal-title": "Differential Geometric Control Theory"
+     },
+     {
+      "key": "ref21",
+      "article-title": "control of nonholonomic wheeled mobile robots by state feedback linearization",
+      "author": "d andre´a-novel",
+      "year": "0",
+      "journal-title": "J Robotics Res"
+     },
+     {
+      "key": "ref24",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0167-6911(92)90019-O"
+     },
+     {
+      "key": "ref23",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/BF01211563"
+     },
+     {
+      "key": "ref26",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/9.173144"
+     },
+     {
+      "key": "ref25",
+      "first-page": "106",
+      "article-title": "controllability and state feedback stabilization of nonholonomic mechanical systems",
+      "author": "campion",
+      "year": "1990",
+      "journal-title": "Advanced Robot Control"
+     }
+    ],
+    "container-title": [
+     "IEEE Transactions on Robotics and Automation"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx4/70/10242/00481750.pdf?arnumber=481750",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       11,
+       29
+      ]
+     ],
+     "date-time": "2021-11-29T15:13:19Z",
+     "timestamp": 1638198799000
+    },
+    "score": 53.274143,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/481750/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1996
+      ]
+     ]
+    },
+    "references-count": 27,
+    "journal-issue": {
+     "issue": "1"
+    },
+    "URL": "https://doi.org/10.1109/70.481750",
+    "ISSN": [
+     "1042-296X"
+    ],
+    "issn-type": [
+     {
+      "value": "1042-296X",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1996
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2024,
+       7,
+       31
+      ]
+     ],
+     "date-time": "2024-07-31T11:09:59Z",
+     "timestamp": 1722424199681
+    },
+    "reference-count": 16,
+    "publisher": "Cambridge University Press (CUP)",
+    "issue": "5",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2008,
+         9,
+         1
+        ]
+       ],
+       "date-time": "2008-09-01T00:00:00Z",
+       "timestamp": 1220227200000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 0,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Robotica"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2008,
+       9
+      ]
+     ]
+    },
+    "abstract": "<jats:title>SUMMARY</jats:title><jats:p>This research presents a comprehensive and useful survey of the kinematic models of wheeled mobile robots and their optimal configurations. The kinematic modeling of wheeled mobile robots with no-slip is presented, by considering four common types of wheels: <jats:italic>fixed, orientable, castor</jats:italic>, and <jats:italic>Swedish</jats:italic>. Next, the accuracy of the kinematic models is discussed considering their sensitivity or relative error amplification, giving rise to the isotropy concept. As practical application of the previous theory, all types of three-wheeled mobile robots are modeled and their optimal (isotropic) configurations for no error amplification are obtained. Finally, three practical examples of error amplification are developed for several types of wheeled mobile robots in order to illustrate the benefits and limitations of the isotropic configurations.</jats:p>",
+    "DOI": "10.1017/s0263574708004165",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2008,
+       2,
+       19
+      ]
+     ],
+     "date-time": "2008-02-19T10:51:23Z",
+     "timestamp": 1203418283000
+    },
+    "page": "587-599",
+    "source": "Crossref",
+    "is-referenced-by-count": 6,
+    "title": [
+     "Kinematic models and isotropy analysis of wheeled mobile robots"
+    ],
+    "prefix": "10.1017",
+    "volume": "26",
+    "author": [
+     {
+      "given": "Luis",
+      "family": "Gracia",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "Josep",
+      "family": "Tornero",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "56",
+    "published-online": {
+     "date-parts": [
+      [
+       2008,
+       9,
+       1
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "S0263574708004165_ref15",
+      "doi-asserted-by": "crossref",
+      "unstructured": "15. Stocco L. , Salcudean S. E. and Sassani F. , “Matrix normalization for optimal robot design,” Proceedings of the IEEE International Conference on Robotics and Automation, Leuven, Belgium (1998) 2, pp. 1346–1351.",
+      "DOI": "10.1109/ROBOT.1998.677292"
+     },
+     {
+      "key": "S0263574708004165_ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1115/1.3258918"
+     },
+     {
+      "key": "S0263574708004165_ref11",
+      "volume-title": "Accuracy and Stability of Numerical Algorithms",
+      "author": "Higham",
+      "year": "1996"
+     },
+     {
+      "key": "S0263574708004165_ref10",
+      "first-page": "80",
+      "volume-title": "Matrix Computations",
+      "author": "Golub",
+      "year": "1996"
+     },
+     {
+      "key": "S0263574708004165_ref9",
+      "unstructured": "9. Kim S. , Moon B. and Jung I. , “Optimal isotropic characteristics of caster wheeled omnidirectional mobile robot,” Proceedings of the IEEE/RSJ International Conference on Intelligent Robots and Systems, Beijing, China (2006) pp. 5576–5581."
+     },
+     {
+      "key": "S0263574708004165_ref1",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/70.481750"
+     },
+     {
+      "key": "S0263574708004165_ref13",
+      "unstructured": "13. Tandirci M. , Angeles J. and Ranjbaran F. , “The characteristic point and the characteristic length of robotic manipulators,” Proceedings. of the ASME 22nd Biennial Mechanisms Conference, Arizona (1992) 45, pp. 203–208."
+     },
+     {
+      "key": "S0263574708004165_ref16",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/70.795800"
+     },
+     {
+      "key": "S0263574708004165_ref7",
+      "unstructured": "7. Kim S. and Kim H. , “Isotropy analysis of caster wheeled omnidirectional mobile robot,” Proceedings of the IEEE International Conference on Robotics and Automation, New Orleans, USA (2004) pp. 3093–3098."
+     },
+     {
+      "key": "S0263574708004165_ref5",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0094-114X(95)00042-W"
+     },
+     {
+      "key": "S0263574708004165_ref8",
+      "unstructured": "8. Kim S. , Kim H. and Moon B. , “Local and global isotropy of caster wheeled omnidirectional mobile robots,” Proceedings of the IEEE International Conference on Robotics and Automation, Barcelona, Spain (2005) pp. 3457–3462."
+     },
+     {
+      "key": "S0263574708004165_ref2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1002/rob.4620040209"
+     },
+     {
+      "key": "S0263574708004165_ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1163/1568553053020241"
+     },
+     {
+      "key": "S0263574708004165_ref14",
+      "doi-asserted-by": "crossref",
+      "unstructured": "14. Ma O. and Angeles J. , “Optimum architecture design of platform manipulators,” Proceedings of the IEEE International Conference on Advanced Robotics, Pisa, Italy (1991) pp. 1131–1135.",
+      "DOI": "10.1109/ICAR.1991.240404"
+     },
+     {
+      "key": "S0263574708004165_ref4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1017/S0263574707003578"
+     },
+     {
+      "key": "S0263574708004165_ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1177/027836498900800502"
+     }
+    ],
+    "container-title": [
+     "Robotica"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0263574708004165",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       4,
+       8
+      ]
+     ],
+     "date-time": "2019-04-08T20:15:10Z",
+     "timestamp": 1554754510000
+    },
+    "score": 40.205452,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/S0263574708004165/type/journal_article"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2008,
+       9
+      ]
+     ]
+    },
+    "references-count": 16,
+    "journal-issue": {
+     "issue": "5",
+     "published-print": {
+      "date-parts": [
+       [
+        2008,
+        9
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0263574708004165"
+    ],
+    "URL": "https://doi.org/10.1017/s0263574708004165",
+    "ISSN": [
+     "0263-5747",
+     "1469-8668"
+    ],
+    "issn-type": [
+     {
+      "value": "0263-5747",
+      "type": "print"
+     },
+     {
+      "value": "1469-8668",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2008,
+       9
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

@@ -1,0 +1,697 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 6186540,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       26
+      ]
+     ],
+     "date-time": "2026-11-26T17:56:10Z",
+     "timestamp": 1795715770906,
+     "version": "4.11.3"
+    },
+    "reference-count": 18,
+    "publisher": "IEEE Comput. Soc. Press",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "DOI": "10.1109/robot.1990.126006",
+    "type": "proceedings-article",
+    "created": {
+     "date-parts": [
+      [
+       2002,
+       12,
+       4
+      ]
+     ],
+     "date-time": "2002-12-04T17:06:04Z",
+     "timestamp": 1039021564000
+    },
+    "page": "384-389",
+    "source": "Crossref",
+    "is-referenced-by-count": 1024,
+    "title": [
+     "A stable tracking control method for an autonomous mobile robot"
+    ],
+    "prefix": "10.1109",
+    "author": [
+     {
+      "given": "Y.",
+      "family": "Kanayama",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Y.",
+      "family": "Kimura",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "F.",
+      "family": "Miyazaki",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "T.",
+      "family": "Noguchi",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "263",
+    "reference": [
+     {
+      "key": "ref10",
+      "article-title": "Precise Trajectory Following Control for Autonomous Vehicles",
+      "author": "miyazaki",
+      "year": "1989",
+      "journal-title": "Proc Annual Conf of Institute of Systems Control and Information Engineers"
+     },
+     {
+      "key": "ref11",
+      "author": "koditschek",
+      "year": "1988",
+      "journal-title": "Application of a New Lyapunov Function Global Adaptive Inverse Dynamics for a Single Rigid Body"
+     },
+     {
+      "key": "ref12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1989.100154"
+     },
+     {
+      "key": "ref13",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1989.100153"
+     },
+     {
+      "key": "ref14",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1145/359156.359164"
+     },
+     {
+      "key": "ref15",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.7210/jrsj.2.222"
+     },
+     {
+      "key": "ref16",
+      "article-title": "An Automatic Guidance System of a Self-Controlled Vehicle - The Command System and the Control Algorithm ---",
+      "author": "hongo",
+      "year": "1985",
+      "journal-title": "Proc IECON"
+     },
+     {
+      "key": "ref17",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IROS.1989.637956"
+     },
+     {
+      "key": "ref18",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1007/978-3-642-83957-3_7"
+     },
+     {
+      "key": "ref4",
+      "first-page": "1277",
+      "article-title": "Asynchronous Control of Orientation and Displacement in a Robotic Vehicle",
+      "author": "crowley",
+      "year": "1989",
+      "journal-title": "Proc IEEE Conference on Robotics and Automation"
+     },
+     {
+      "key": "ref3",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/56.787"
+     },
+     {
+      "key": "ref6",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/IROS.1989.637935"
+     },
+     {
+      "key": "ref5",
+      "first-page": "333",
+      "volume": "3",
+      "author": "kanayama",
+      "year": "1986",
+      "journal-title": "Robotics Research"
+     },
+     {
+      "key": "ref8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1988.12280"
+     },
+     {
+      "key": "ref7",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1109/ROBOT.1988.12248"
+     },
+     {
+      "key": "ref2",
+      "first-page": "187",
+      "article-title": "An Experimental System for Automatic Guidance of Robot Vehicle, following the route stored in Memory",
+      "author": "tsumura",
+      "year": "1981",
+      "journal-title": "Proc of 11th Int Symp on Industrial Robots"
+     },
+     {
+      "key": "ref1",
+      "first-page": "1230",
+      "article-title": "Location Estimation and Uncertainty Analysis for Mobile Robots",
+      "author": "wang",
+      "year": "1988",
+      "journal-title": "Proc IEEE International Conference on Robotics and Automation"
+     },
+     {
+      "key": "ref9",
+      "author": "vidyasagar",
+      "year": "1978",
+      "journal-title": "Nonlinear Systems Analysis"
+     }
+    ],
+    "event": {
+     "name": "IEEE International Conference on Robotics and Automation",
+     "location": "Cincinnati, OH, USA"
+    },
+    "container-title": [
+     "Proceedings., IEEE International Conference on Robotics and Automation"
+    ],
+    "link": [
+     {
+      "URL": "http://xplorestaging.ieee.org/ielx5/484/3534/00126006.pdf?arnumber=126006",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2017,
+       3,
+       8
+      ]
+     ],
+     "date-time": "2017-03-08T21:29:01Z",
+     "timestamp": 1489008541000
+    },
+    "score": 43.363487,
+    "resource": {
+     "primary": {
+      "URL": "http://ieeexplore.ieee.org/document/126006/"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       null
+      ]
+     ]
+    },
+    "references-count": 18,
+    "URL": "https://doi.org/10.1109/robot.1990.126006"
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       6,
+       2
+      ]
+     ],
+     "date-time": "2026-06-02T17:35:19Z",
+     "timestamp": 1780421719459,
+     "version": "3.54.1"
+    },
+    "reference-count": 5,
+    "publisher": "Trans Tech Publications, Ltd.",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         7,
+         27
+        ]
+       ],
+       "date-time": "2011-07-27T00:00:00Z",
+       "timestamp": 1311724800000
+      },
+      "content-version": "vor",
+      "delay-in-days": 26,
+      "URL": "https://www.scientific.net/PolicyAndEthics/PublishingPolicies"
+     },
+     {
+      "start": {
+       "date-parts": [
+        [
+         2011,
+         7,
+         27
+        ]
+       ],
+       "date-time": "2011-07-27T00:00:00Z",
+       "timestamp": 1311724800000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 26,
+      "URL": "https://www.scientific.net/license/TDM_Licenser.pdf"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "AMM"
+    ],
+    "abstract": "<jats:p>This paper proposes an Autonomous Welding Mobile Robot (AWMR) used in shipbuilding and large spherical tank welding and its control method. In this method, both the moving and rotating velocity of the mobile platform and the cross slider were controlled simultaneously. The stability of control method was proved through the use of a Liapunov function. Although any set of positive parameters makes the system stable, a condition on the parameters for the system being critically damped for a small disturbance is obtained through linearizing the system's differential equation. In the simulation, we analyzed line and circle-line tracking problem. And the tracking responses with and without velocity limited is also presented. It is shown that the output responses represent non-oscillatory property and effectiveness of the tracking method.</jats:p>",
+    "DOI": "10.4028/www.scientific.net/amm.79.264",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       8,
+       8
+      ]
+     ],
+     "date-time": "2011-08-08T07:49:52Z",
+     "timestamp": 1312789792000
+    },
+    "page": "264-269",
+    "source": "Crossref",
+    "is-referenced-by-count": 3,
+    "title": [
+     "A Stable Tracking Control Method for an Autonomous Welding Mobile Robot"
+    ],
+    "prefix": "10.4028",
+    "volume": "79",
+    "author": [
+     {
+      "given": "Yan Qing",
+      "family": "Wang",
+      "sequence": "first",
+      "affiliation": [
+       {
+        "name": "Nanchang University"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Yan Hui",
+      "family": "Ye",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Nanchang University"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     },
+     {
+      "given": "Hua",
+      "family": "Zhang",
+      "sequence": "additional",
+      "affiliation": [
+       {
+        "name": "Nanchang University"
+       }
+      ],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "2457",
+    "published-online": {
+     "date-parts": [
+      [
+       2011,
+       7
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "2449474",
+      "doi-asserted-by": "crossref",
+      "unstructured": "Y. Kanayama, Y. Kimura, F. Miyazaki and T. Noguchi: Int. Conf. on Robotics and Automation (1990), pp.384-389.",
+      "DOI": "10.1109/ROBOT.1990.126006"
+     },
+     {
+      "key": "2449475",
+      "unstructured": "D. H. Kim and J. H. Oh: IEEE Int. Conf. on Control Applications (1998), pp.1297-1301."
+     },
+     {
+      "key": "2449476",
+      "doi-asserted-by": "crossref",
+      "unstructured": "W. S. Yoo, J. D. Kim and S. J. Na: Mechatronics (2001), Vol. 11, pp.853-868.",
+      "DOI": "10.1016/S0957-4158(00)00036-2"
+     },
+     {
+      "key": "2449477",
+      "unstructured": "Gao Yanfeng, Zhang Hua and Mao Zhiwei: Jixie Gongcheng Xuebao/Journal of Mechanical Engineering(2009), Vol. 45, n 9, pp.64-71."
+     },
+     {
+      "key": "2449478",
+      "unstructured": "Ye Yanhui, Zhang Hua and Gao Yanfeng: International Conference on Computer Application and System Modeling (2010), Vol. 3, pp.3399-3402."
+     }
+    ],
+    "container-title": [
+     "Applied Mechanics and Materials"
+    ],
+    "link": [
+     {
+      "URL": "https://www.scientific.net/AMM.79.264.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       1,
+       12
+      ]
+     ],
+     "date-time": "2021-01-12T21:44:04Z",
+     "timestamp": 1610487844000
+    },
+    "score": 42.261803,
+    "resource": {
+     "primary": {
+      "URL": "https://www.scientific.net/AMM.79.264"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2011,
+       7
+      ]
+     ]
+    },
+    "references-count": 5,
+    "URL": "https://doi.org/10.4028/www.scientific.net/amm.79.264",
+    "ISSN": [
+     "1662-7482"
+    ],
+    "issn-type": [
+     {
+      "value": "1662-7482",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2011,
+       7
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       6
+      ]
+     ],
+     "date-time": "2025-06-06T14:48:47Z",
+     "timestamp": 1749221327487
+    },
+    "reference-count": 5,
+    "publisher": "Cambridge University Press (CUP)",
+    "issue": "3",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2009,
+         3,
+         9
+        ]
+       ],
+       "date-time": "2009-03-09T00:00:00Z",
+       "timestamp": 1236556800000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 5791,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Robotica"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       1993,
+       5
+      ]
+     ]
+    },
+    "abstract": "<jats:title>SUMMARY</jats:title><jats:p>This paper proposes a fast tracking error control method for a mobile robot with two differentially driven wheels. The tracking error between reference state and current state is transformed to the required displacement changes of each drive wheel by a wheel Jacobian. The major objective of this paper is to propose a control method for eliminating the tracking error quickly by controlling two independent driving wheels at the same time. To avoid long computational requirements of a Cartesian-based control, a kinematic model of the vehicle and co-ordinate system are introduced. Several simulation results are presented using this method. The fast tracking error control method proposed is mainly hardware-independent and Hence can be applied to various kinds of mobile robots which have two differentially driven wheels. The method was implemented on an experimental vehicle, WCVS, The experimentation shows a performance suitable for practical applications.</jats:p>",
+    "DOI": "10.1017/s0263574700016076",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2009,
+       3,
+       10
+      ]
+     ],
+     "date-time": "2009-03-10T09:16:04Z",
+     "timestamp": 1236676564000
+    },
+    "page": "209-215",
+    "source": "Crossref",
+    "is-referenced-by-count": 9,
+    "title": [
+     "A fast tracking error control method for an autonomous mobile robot"
+    ],
+    "prefix": "10.1017",
+    "volume": "11",
+    "author": [
+     {
+      "given": "S.S.",
+      "family": "Lee",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     },
+     {
+      "given": "J.H.",
+      "family": "Williams",
+      "sequence": "additional",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "56",
+    "published-online": {
+     "date-parts": [
+      [
+       2009,
+       3,
+       9
+      ]
+     ]
+    },
+    "reference": [
+     {
+      "key": "S0263574700016076_ref002",
+      "first-page": "1504",
+      "article-title": "Local Path Control for an Autonomous Vehicle",
+      "volume": "3",
+      "author": "Nelson",
+      "year": "1988",
+      "journal-title": "Proc. IEEE Int. Conf. on Robotics and Automation"
+     },
+     {
+      "key": "S0263574700016076_ref003",
+      "first-page": "384",
+      "article-title": "A Stable Tracking Control Method for an Autonomous Mobile Robot",
+      "volume": "1",
+      "author": "Kimura",
+      "year": "1990",
+      "journal-title": "Proc. IEEE Int. Conf. on Robotics and Automation"
+     },
+     {
+      "key": "S0263574700016076_ref001",
+      "first-page": "1315",
+      "article-title": "A Locomotion Control Method for Autonomous Vehicles",
+      "author": "Kanayama",
+      "year": "1988",
+      "journal-title": "Proc. IEEE Int. Conf. on Robotics and Automation"
+     },
+     {
+      "key": "S0263574700016076_ref005",
+      "volume-title": "Introduction to Robotics",
+      "author": "Craig",
+      "year": "1989"
+     },
+     {
+      "key": "S0263574700016076_ref004",
+      "unstructured": "4. Lee S. S. , “A Study of Local Path Controller for Autonomous Vehicle Systems” PhD Thesis (University of Wales, Cardiff, U.K., 1992)."
+     }
+    ],
+    "container-title": [
+     "Robotica"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0263574700016076",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       5,
+       15
+      ]
+     ],
+     "date-time": "2019-05-15T19:10:54Z",
+     "timestamp": 1557947454000
+    },
+    "score": 36.87517,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/S0263574700016076/type/journal_article"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1993,
+       5
+      ]
+     ]
+    },
+    "references-count": 5,
+    "journal-issue": {
+     "issue": "3",
+     "published-print": {
+      "date-parts": [
+       [
+        1993,
+        5
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0263574700016076"
+    ],
+    "URL": "https://doi.org/10.1017/s0263574700016076",
+    "ISSN": [
+     "0263-5747",
+     "1469-8668"
+    ],
+    "issn-type": [
+     {
+      "value": "0263-5747",
+      "type": "print"
+     },
+     {
+      "value": "1469-8668",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       1993,
+       5
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

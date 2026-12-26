@@ -1,0 +1,184 @@
+{
+ "Siegwart": {
+  "numFound": 2,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 2,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": [
+   {
+    "author_name": [
+     "Roland Siegwart"
+    ],
+    "edition_count": 1,
+    "isbn": [
+     "9780262015356",
+     "0262015358"
+    ],
+    "publish_year": [
+     2011
+    ],
+    "publisher": [
+     "MIT Press"
+    ],
+    "title": "Introduction to autonomous mobile robots"
+   },
+   {
+    "author_name": [
+     "Roland Siegwart"
+    ],
+    "edition_count": 5,
+    "isbn": [
+     "9780262256995",
+     "1417561815",
+     "0262256991",
+     "9781417561810",
+     "9780262332651",
+     "9780262295321",
+     "0262332655",
+     "9780262195027",
+     "0262295326",
+     "026219502X"
+    ],
+    "publish_year": [
+     2011,
+     2004
+    ],
+    "publisher": [
+     "The MIT Press",
+     "MIT Press"
+    ],
+    "title": "Introduction to autonomous mobile robots"
+   }
+  ]
+ },
+ "Rawlings": {
+  "numFound": 2,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 2,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": [
+   {
+    "author_name": [
+     "James Blake Rawlings"
+    ],
+    "edition_count": 1,
+    "isbn": [
+     "9780975937709",
+     "0975937707"
+    ],
+    "publish_year": [
+     2009
+    ],
+    "publisher": [
+     "Nob Hill Pub.",
+     "Nob Hill Pub, Llc"
+    ],
+    "title": "Model predictive control"
+   },
+   {
+    "author_name": [
+     "James B. Rawlings",
+     "David Q. Mayne",
+     "Moritz M. Diehl"
+    ],
+    "edition_count": 2,
+    "isbn": [
+     "9780975937730",
+     "9780975937754",
+     "0975937758",
+     "0975937731"
+    ],
+    "publish_year": [
+     2017,
+     2020
+    ],
+    "publisher": [
+     "Nob Hill Publishing, LLC",
+     "Nob Hill Publishing"
+    ],
+    "title": "Model Predictive Control"
+   }
+  ]
+ },
+ "Rajamani": {
+  "numFound": 2,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 2,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": [
+   {
+    "author_name": [
+     "Rajesh Rajamani"
+    ],
+    "edition_count": 5,
+    "isbn": [
+     "0387288236",
+     "9780387288239",
+     "9781461414339",
+     "1489985468",
+     "1461414334",
+     "0387263969",
+     "1441938893",
+     "9781489985460",
+     "9781441938893",
+     "9780387263960"
+    ],
+    "publish_year": [
+     2011,
+     2005,
+     2014
+    ],
+    "publisher": [
+     "Springer"
+    ],
+    "title": "Vehicle dynamics and control"
+   },
+   {
+    "author_name": [
+     "Rajesh Rajamani"
+    ],
+    "edition_count": 1,
+    "isbn": [
+     "9781461414322",
+     "1461414326"
+    ],
+    "publish_year": [
+     2011
+    ],
+    "publisher": [
+     "Springer"
+    ],
+    "title": "Vehicle Dynamics and Control\r\n            \r\n                Mechanical Engineering"
+   }
+  ]
+ },
+ "蔡自兴": {
+  "numFound": 0,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 0,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": []
+ },
+ "韩京清": {
+  "numFound": 0,
+  "start": 0,
+  "numFoundExact": true,
+  "num_found": 0,
+  "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+  "q": "",
+  "offset": null,
+  "docs": []
+ }
+}

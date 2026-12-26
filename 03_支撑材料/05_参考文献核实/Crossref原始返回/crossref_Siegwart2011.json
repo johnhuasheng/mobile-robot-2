@@ -1,0 +1,486 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 2031230,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       21
+      ]
+     ],
+     "date-time": "2025-06-21T04:07:08Z",
+     "timestamp": 1750478828502,
+     "version": "3.41.0"
+    },
+    "reference-count": 0,
+    "publisher": "Cambridge University Press (CUP)",
+    "issue": "2",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2005,
+         3,
+         11
+        ]
+       ],
+       "date-time": "2005-03-11T00:00:00Z",
+       "timestamp": 1110499200000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 10,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Robotica"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2005,
+       3
+      ]
+     ]
+    },
+    "DOI": "10.1017/s0263574705221628",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2005,
+       3,
+       11
+      ]
+     ],
+     "date-time": "2005-03-11T09:44:10Z",
+     "timestamp": 1110534250000
+    },
+    "page": "271-272",
+    "source": "Crossref",
+    "is-referenced-by-count": 4,
+    "title": [
+     "<b>INTRODUCTION TO AUTONOMOUS MOBILE ROBOTS</b>, by Roland Siegwart and Illah R. Nourbakhsh, MIT Press, 2004, xiii+321 pp., ISBN 0-262-19502-X. (Hardback, £27.95)"
+    ],
+    "prefix": "10.1017",
+    "volume": "23",
+    "author": [
+     {
+      "given": "M. J.",
+      "family": "Gilmartin",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "56",
+    "published-online": {
+     "date-parts": [
+      [
+       2005,
+       3,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "Robotica"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0263574705221628",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2025,
+       6,
+       20
+      ]
+     ],
+     "date-time": "2025-06-20T21:55:59Z",
+     "timestamp": 1750456559000
+    },
+    "score": 42.231777,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/S0263574705221628/type/journal_article"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2005,
+       3
+      ]
+     ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2005,
+        7
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0263574705221628"
+    ],
+    "URL": "https://doi.org/10.1017/s0263574705221628",
+    "ISSN": [
+     "0263-5747",
+     "1469-8668"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0263-5747"
+     },
+     {
+      "type": "electronic",
+      "value": "1469-8668"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2005,
+       3
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       5
+      ]
+     ],
+     "date-time": "2026-01-05T18:33:58Z",
+     "timestamp": 1767638038790,
+     "version": "3.48.0"
+    },
+    "reference-count": 0,
+    "publisher": "Maximum Academic Press",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2005,
+         11,
+         11
+        ]
+       ],
+       "date-time": "2005-11-11T00:00:00Z",
+       "timestamp": 1131667200000
+      },
+      "content-version": "unspecified",
+      "delay-in-days": 345,
+      "URL": "https://www.cambridge.org/core/terms"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "The Knowledge Engineering Review"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2004,
+       12
+      ]
+     ]
+    },
+    "DOI": "10.1017/s0269888905210354",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2019,
+       5,
+       6
+      ]
+     ],
+     "date-time": "2019-05-06T15:28:47Z",
+     "timestamp": 1557156527000
+    },
+    "page": "379-380",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "<b>Introduction to Autonomous Mobile Robots</b>\n                    by Roland Siegwart and Illah R. Nourbakhsh, MIT Press, 321 pp., $50.00, ISBN 0-262-19502"
+    ],
+    "prefix": "10.48130",
+    "volume": "19",
+    "author": [
+     {
+      "given": "Simon",
+      "family": "Parsons",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "27968",
+    "published-online": {
+     "date-parts": [
+      [
+       2005,
+       11,
+       11
+      ]
+     ]
+    },
+    "container-title": [
+     "The Knowledge Engineering Review"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/S0269888905210354",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2026,
+       1,
+       5
+      ]
+     ],
+     "date-time": "2026-01-05T14:43:23Z",
+     "timestamp": 1767624203000
+    },
+    "score": 42.150803,
+    "resource": {
+     "primary": {
+      "URL": "https://www.cambridge.org/core/product/identifier/S0269888905210354/type/journal_article"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2004,
+       12
+      ]
+     ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2004,
+        12
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0269888905210354"
+    ],
+    "URL": "https://doi.org/10.1017/s0269888905210354",
+    "ISSN": [
+     "0269-8889",
+     "1469-8005"
+    ],
+    "issn-type": [
+     {
+      "type": "print",
+      "value": "0269-8889"
+     },
+     {
+      "type": "electronic",
+      "value": "1469-8005"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2004,
+       12
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       11
+      ]
+     ],
+     "date-time": "2026-11-11T14:06:49Z",
+     "timestamp": 1794406009684,
+     "version": "4.9.0"
+    },
+    "publisher-location": "Boston, MA",
+    "reference-count": 0,
+    "publisher": "Springer US",
+    "isbn-type": [
+     {
+      "value": "9781461379003",
+      "type": "print"
+     },
+     {
+      "value": "9781461563174",
+      "type": "electronic"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "published-print": {
+     "date-parts": [
+      [
+       1997
+      ]
+     ]
+    },
+    "DOI": "10.1007/978-1-4615-6317-4_1",
+    "type": "book-chapter",
+    "created": {
+     "date-parts": [
+      [
+       2011,
+       12,
+       7
+      ]
+     ],
+     "date-time": "2011-12-07T19:50:43Z",
+     "timestamp": 1323287443000
+    },
+    "page": "1-8",
+    "source": "Crossref",
+    "is-referenced-by-count": 0,
+    "title": [
+     "Introduction"
+    ],
+    "prefix": "10.1007",
+    "author": [
+     {
+      "given": "Illah Reza",
+      "family": "Nourbakhsh",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "297",
+    "container-title": [
+     "Interleaving Planning and Execution for Autonomous Robots"
+    ],
+    "link": [
+     {
+      "URL": "http://link.springer.com/content/pdf/10.1007/978-1-4615-6317-4_1.pdf",
+      "content-type": "unspecified",
+      "content-version": "vor",
+      "intended-application": "similarity-checking"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2021,
+       5,
+       1
+      ]
+     ],
+     "date-time": "2021-05-01T07:44:58Z",
+     "timestamp": 1619855098000
+    },
+    "score": 36.839058,
+    "resource": {
+     "primary": {
+      "URL": "http://link.springer.com/10.1007/978-1-4615-6317-4_1"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       1997
+      ]
+     ]
+    },
+    "ISBN": [
+     "9781461379003",
+     "9781461563174"
+    ],
+    "references-count": 0,
+    "URL": "https://doi.org/10.1007/978-1-4615-6317-4_1",
+    "relation": {
+     "is-part-of": [
+      {
+       "id-type": "doi",
+       "id": "https://doi.org/10.1007/978-1-4615-6317-4",
+       "asserted-by": "object"
+      }
+     ]
+    },
+    "published": {
+     "date-parts": [
+      [
+       1997
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}

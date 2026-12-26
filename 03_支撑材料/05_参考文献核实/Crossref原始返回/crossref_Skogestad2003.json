@@ -1,0 +1,731 @@
+{
+ "status": "ok",
+ "message-type": "work-list",
+ "message-version": "1.0.0",
+ "message": {
+  "facets": {},
+  "total-results": 4478691,
+  "items": [
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       12,
+       10
+      ]
+     ],
+     "date-time": "2026-12-10T03:19:44Z",
+     "timestamp": 1796872784465,
+     "version": "4.11.3"
+    },
+    "reference-count": 19,
+    "publisher": "Elsevier BV",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2003,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2003-06-01T00:00:00Z",
+       "timestamp": 1054425600000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Journal of Process Control"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2003,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1016/s0959-1524(02)00062-8",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2002,
+       12,
+       28
+      ]
+     ],
+     "date-time": "2002-12-28T08:43:40Z",
+     "timestamp": 1041065020000
+    },
+    "page": "291-309",
+    "source": "Crossref",
+    "is-referenced-by-count": 1742,
+    "title": [
+     "Simple analytic rules for model reduction and PID controller tuning"
+    ],
+    "prefix": "10.1016",
+    "volume": "13",
+    "author": [
+     {
+      "given": "Sigurd",
+      "family": "Skogestad",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "reference": [
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB1",
+      "first-page": "759",
+      "article-title": "Optimum settings for automatic controllers",
+      "volume": "64",
+      "author": "Ziegler",
+      "year": "1942",
+      "journal-title": "Trans. A.S.M.E."
+     },
+     {
+      "issue": "1",
+      "key": "10.1016/S0959-1524(02)00062-8_BIB2",
+      "doi-asserted-by": "crossref",
+      "first-page": "252",
+      "DOI": "10.1021/i200032a041",
+      "article-title": "Internal model control. 4. PID controller design",
+      "volume": "25",
+      "author": "Rivera",
+      "year": "1986",
+      "journal-title": "Ind. Eng. Chem. Res."
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB3",
+      "series-title": "Principles and Practice of Automatic Process Control",
+      "author": "Smith",
+      "year": "1985"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB4",
+      "first-page": "2628",
+      "article-title": "Tuning PI controllers for integrator/dead time processes",
+      "author": "Tyreus",
+      "year": "1992",
+      "journal-title": "Ind. Eng. Chem. Res."
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB5",
+      "series-title": "PID Controllers: Theory, Design and Tuning",
+      "author": "Astrom",
+      "year": "1995"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB6",
+      "first-page": "33",
+      "article-title": "Consider IMC tuning to improve controller performance",
+      "author": "Chien",
+      "year": "1990",
+      "journal-title": "Chemical Engineering Progress"
+     },
+     {
+      "issue": "10",
+      "key": "10.1016/S0959-1524(02)00062-8_BIB7",
+      "doi-asserted-by": "crossref",
+      "first-page": "3437",
+      "DOI": "10.1021/ie9602872",
+      "article-title": "Improved filter design in internal model control",
+      "volume": "35",
+      "author": "Horn",
+      "year": "1996",
+      "journal-title": "Ind. Eng. Chem. Res."
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB8",
+      "series-title": "Multivariable Feedback Control",
+      "author": "Skogestad",
+      "year": "1996"
+     },
+     {
+      "issue": "5",
+      "key": "10.1016/S0959-1524(02)00062-8_BIB9",
+      "doi-asserted-by": "crossref",
+      "first-page": "585",
+      "DOI": "10.1016/S0005-1098(98)00011-9",
+      "article-title": "Design of PI controllers based on non-convex optimization",
+      "volume": "34",
+      "author": "Astrom",
+      "year": "1998",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB10",
+      "first-page": "217",
+      "article-title": "Closer control of loops with dead time",
+      "volume": "53",
+      "author": "Smith",
+      "year": "1957",
+      "journal-title": "Chem. Eng. Prog."
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB11",
+      "series-title": "Process Control",
+      "author": "Marlin",
+      "year": "1995"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB12",
+      "series-title": "Process Dynamics and Control",
+      "author": "Seborg",
+      "year": "1989"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB13",
+      "doi-asserted-by": "crossref",
+      "unstructured": "T. Hagglund, K.J. Astrom. Revisiting the Ziegler-Nichols tuning rules for PI control. Asian Journal of Control (in press).",
+      "DOI": "10.1111/j.1934-6093.2002.tb00076.x"
+     },
+     {
+      "issue": "12",
+      "key": "10.1016/S0959-1524(02)00062-8_BIB14",
+      "doi-asserted-by": "crossref",
+      "first-page": "1983",
+      "DOI": "10.1016/0005-1098(94)90060-4",
+      "article-title": "Automatic tuning of PID controllers based on transfer function estimation",
+      "volume": "30",
+      "author": "Schei",
+      "year": "1994",
+      "journal-title": "Automatica"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB15",
+      "unstructured": "S. M. Hellem, Evaluation of simple methods for tuning of PID-controllers. Technical report, 4th year project. Department of Chemical Engineering, Norwegian University of Science and Technology, Trondheim, 2001. http://www.chemeng.ntnu.no/users/skoge/diplom/prosjekt01/hellem/."
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB16",
+      "doi-asserted-by": "crossref",
+      "first-page": "553",
+      "DOI": "10.1115/1.2899252",
+      "article-title": "A new look at PID-controller tuning",
+      "volume": "116",
+      "author": "Pessen",
+      "year": "1994",
+      "journal-title": "Trans. ASME (J. of Dyn. Systems, Meas. and Control)"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB17",
+      "doi-asserted-by": "crossref",
+      "first-page": "43",
+      "DOI": "10.1016/0019-0578(94)90035-3",
+      "article-title": "Simplified IMC-PID tuning rules",
+      "volume": "33",
+      "author": "Fruehauf",
+      "year": "1994",
+      "journal-title": "ISA Transactions"
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB18",
+      "unstructured": "O. Holm, A. Butler, Robustness and performance analysis of PI and PID controller tunings, Technical report, 4th year project. Department of Chemical Engineering, Norwegian University of Science and Technology, Trondheim, 1998. http://www.chemeng.ntnu.no/users/skoge/diplom/prosjekt98/holm-butler/."
+     },
+     {
+      "key": "10.1016/S0959-1524(02)00062-8_BIB19",
+      "unstructured": "S. Skogestad, Probably the best simple PID tuning rules in the world. AIChE Annual Meeting, Reno, Nevada, November 2001 http://www.chemeng.ntnu.no/users/skoge/publications/2001/tuningpaper-reno/."
+     }
+    ],
+    "container-title": [
+     "Journal of Process Control"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0959152402000628?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0959152402000628?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       4,
+       9
+      ]
+     ],
+     "date-time": "2019-04-09T05:22:48Z",
+     "timestamp": 1554787368000
+    },
+    "score": 57.59843,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0959152402000628"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2003,
+       6
+      ]
+     ]
+    },
+    "references-count": 19,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2003,
+        6
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0959152402000628"
+    ],
+    "URL": "https://doi.org/10.1016/s0959-1524(02)00062-8",
+    "ISSN": [
+     "0959-1524"
+    ],
+    "issn-type": [
+     {
+      "value": "0959-1524",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2003,
+       6
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2026,
+       11,
+       10
+      ]
+     ],
+     "date-time": "2026-11-10T04:18:15Z",
+     "timestamp": 1794284295148,
+     "version": "4.9.0"
+    },
+    "reference-count": 19,
+    "publisher": "Norwegian Society of Automatic Control",
+    "issue": "2",
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "MIC"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2004
+      ]
+     ]
+    },
+    "DOI": "10.4173/mic.2004.2.2",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2009,
+       5,
+       26
+      ]
+     ],
+     "date-time": "2009-05-26T07:14:14Z",
+     "timestamp": 1243322054000
+    },
+    "page": "85-120",
+    "source": "Crossref",
+    "is-referenced-by-count": 111,
+    "title": [
+     "Simple analytic rules for model reduction and PID controller tuning"
+    ],
+    "prefix": "10.4173",
+    "volume": "25",
+    "author": [
+     {
+      "given": "Sigurd",
+      "family": "Skogestad",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "vocabulary": "crossref",
+        "role": "author"
+       }
+      ]
+     }
+    ],
+    "member": "2675",
+    "reference": [
+     {
+      "key": "10.4173/mic.2004.2.2-BIB1",
+      "author": "ÅSTRÖM",
+      "year": "1995",
+      "unstructured": "ÅSTRÖM, K. J. and HÄGGLUND, T. (1995). PID Controllers: Theory, Design and Tuning, 2nd Edition (Instrument Society of America, Research Triangle Park)"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB2",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/S0005-1098(98)00011-9"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB3",
+      "author": "CHIEN",
+      "year": "1990",
+      "unstructured": "CHIEN, I. L. and FRUEHAUF, P. S. (1990). Consider IMC tuning to improve controller performance, Chemical Engineering Progress, 33-4-1."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB4",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0019-0578(94)90035-3"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB5",
+      "author": "HÄGGLUNND",
+      "unstructured": "HÄGGLUNND, T. and ÅSTRÖM, K. J. (in press). Revisiting the Ziegler-Nichols tuning rules for PI control, Asian Journal of Control."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB6",
+      "author": "HELLEM",
+      "year": "2001",
+      "unstructured": "HELLEM, S. M. (2001). Evaluation of simple methods for tuning of PID-controllers. Technical report, 4th year project. Department of Chemical Engineering, Norwegian University of Science and Technology, Trondheim, http://www.chemeng.ntnu.no/users/skoge/diplom/prosjekt01/hellem"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB7",
+      "author": "HOLM",
+      "year": "1998",
+      "unstructured": "HOLM, O. and BUTLER, A. (1998). Robustness and performance analysis of PT and PID controller tunings, Technical report, 4th year project. Department of Chemical Engineering, Norwegian University of Science and Technology, Trondheim, http://www.chemeng.ntnu.no/users/skoge/diplom/prosjekt98/holm-butler"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB8",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1021/ie9602872"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB9",
+      "author": "MARLIN",
+      "year": "1995",
+      "unstructured": "MARLIN, T. E. (1995). Process Control (New York: McGraw-Hill)."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB10",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1115/1.2899252"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB11",
+      "author": "RIVERA",
+      "year": "1986",
+      "unstructured": "RIVERA, D. E., MORARI, M. and SKOGESTAD, S. (1986). Internal model control. 4. PID controller design, Ind Eng. Chem. Res., 25(1): 252-265."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB12",
+      "doi-asserted-by": "publisher",
+      "DOI": "10.1016/0005-1098(94)90060-4"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB13",
+      "author": "SEBORG",
+      "year": "1989",
+      "unstructured": "SEBORG, D. E., EDGAR, T. F. and MELLICHAMP, D. A. (1989). Process Dynamics and Control (New York: John Wiley and Sons)."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB14",
+      "author": "SKOGESTAD",
+      "year": "2001",
+      "unstructured": "SKOGESTAD, S. (2001). Probably the best simple PID tuning rules in the world. AIChE Annual Meeting, Reno, Nevada, November, http://www.chemeng.ntnu.no/users/skoge/publications/200 Muningpaper-reno"
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB15",
+      "author": "SKOGESTAD",
+      "year": "1996",
+      "unstructured": "SKOGESTAD, S. and POSTLETHWAITE, I. (1996). Multivariable Feedback Control (Chichester: John Wiley and Sons)."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB16",
+      "author": "SMITH",
+      "year": "1957",
+      "unstructured": "SMITH, O. J. (1957). Closer control of loops with dead time, Chem. Eng Frog, 53: 217."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB17",
+      "author": "SMITH",
+      "year": "1985",
+      "unstructured": "SMITH, C. A., CORRIPIO, A. B. (1985). Principles and Practice of Automatic Process Control (New York: John Wiley and Sons)."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB18",
+      "author": "TYREITS",
+      "year": "1992",
+      "unstructured": "TYREITS, B. D. and LITYBEN, W. L. (1992). Tuning PI controllers for integrator/dead time processes, IS. Eng. Chem. Res., 2628-2631."
+     },
+     {
+      "key": "10.4173/mic.2004.2.2-BIB19",
+      "author": "ZIEGLER",
+      "year": "1942",
+      "unstructured": "ZIEGLER, J. G. and NICHOLS, N. B. (1942). Optimum settings for automatic controllers, Trans. ASME, 64: 759-768."
+     }
+    ],
+    "container-title": [
+     "Modeling, Identification and Control: A Norwegian Research Bulletin"
+    ],
+    "language": "en",
+    "deposited": {
+     "date-parts": [
+      [
+       2011,
+       7,
+       13
+      ]
+     ],
+     "date-time": "2011-07-13T11:52:50Z",
+     "timestamp": 1310557970000
+    },
+    "score": 55.50476,
+    "resource": {
+     "primary": {
+      "URL": "http://www.mic-journal.no/ABS/MIC-2004-2-2.asp"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2004
+      ]
+     ]
+    },
+    "references-count": 19,
+    "journal-issue": {
+     "issue": "2",
+     "published-print": {
+      "date-parts": [
+       [
+        2004
+       ]
+      ]
+     }
+    },
+    "URL": "https://doi.org/10.4173/mic.2004.2.2",
+    "ISSN": [
+     "0332-7353",
+     "1890-1328"
+    ],
+    "issn-type": [
+     {
+      "value": "0332-7353",
+      "type": "print"
+     },
+     {
+      "value": "1890-1328",
+      "type": "electronic"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2004
+      ]
+     ]
+    }
+   },
+   {
+    "indexed": {
+     "date-parts": [
+      [
+       2025,
+       10,
+       27
+      ]
+     ],
+     "date-time": "2025-10-27T15:49:33Z",
+     "timestamp": 1761580173029
+    },
+    "reference-count": 0,
+    "publisher": "Elsevier BV",
+    "issue": "4",
+    "license": [
+     {
+      "start": {
+       "date-parts": [
+        [
+         2004,
+         6,
+         1
+        ]
+       ],
+       "date-time": "2004-06-01T00:00:00Z",
+       "timestamp": 1086048000000
+      },
+      "content-version": "tdm",
+      "delay-in-days": 0,
+      "URL": "https://www.elsevier.com/tdm/userlicense/1.0/"
+     }
+    ],
+    "content-domain": {
+     "domain": [],
+     "crossmark-restriction": false
+    },
+    "short-container-title": [
+     "Journal of Process Control"
+    ],
+    "published-print": {
+     "date-parts": [
+      [
+       2004,
+       6
+      ]
+     ]
+    },
+    "DOI": "10.1016/j.jprocont.2003.09.001",
+    "type": "journal-article",
+    "created": {
+     "date-parts": [
+      [
+       2003,
+       12,
+       12
+      ]
+     ],
+     "date-time": "2003-12-12T09:46:20Z",
+     "timestamp": 1071222380000
+    },
+    "page": "465",
+    "source": "Crossref",
+    "is-referenced-by-count": 6,
+    "title": [
+     "Corrections and comments from the author on the paper “Simple analytic rules for model reduction and PID controller tuning”, Journal of Process Control 13 (2003) 291–309"
+    ],
+    "prefix": "10.1016",
+    "volume": "14",
+    "author": [
+     {
+      "given": "Sigurd",
+      "family": "Skogestad",
+      "sequence": "first",
+      "affiliation": [],
+      "role": [
+       {
+        "role": "author",
+        "vocabulary": "crossref"
+       }
+      ]
+     }
+    ],
+    "member": "78",
+    "container-title": [
+     "Journal of Process Control"
+    ],
+    "language": "en",
+    "link": [
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0959152403000957?httpAccept=text/xml",
+      "content-type": "text/xml",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     },
+     {
+      "URL": "https://api.elsevier.com/content/article/PII:S0959152403000957?httpAccept=text/plain",
+      "content-type": "text/plain",
+      "content-version": "vor",
+      "intended-application": "text-mining"
+     }
+    ],
+    "deposited": {
+     "date-parts": [
+      [
+       2019,
+       1,
+       27
+      ]
+     ],
+     "date-time": "2019-01-27T20:54:53Z",
+     "timestamp": 1548622493000
+    },
+    "score": 47.449284,
+    "resource": {
+     "primary": {
+      "URL": "https://linkinghub.elsevier.com/retrieve/pii/S0959152403000957"
+     }
+    },
+    "issued": {
+     "date-parts": [
+      [
+       2004,
+       6
+      ]
+     ]
+    },
+    "references-count": 0,
+    "journal-issue": {
+     "issue": "4",
+     "published-print": {
+      "date-parts": [
+       [
+        2004,
+        6
+       ]
+      ]
+     }
+    },
+    "alternative-id": [
+     "S0959152403000957"
+    ],
+    "URL": "https://doi.org/10.1016/j.jprocont.2003.09.001",
+    "ISSN": [
+     "0959-1524"
+    ],
+    "issn-type": [
+     {
+      "value": "0959-1524",
+      "type": "print"
+     }
+    ],
+    "published": {
+     "date-parts": [
+      [
+       2004,
+       6
+      ]
+     ]
+    }
+   }
+  ],
+  "items-per-page": 3,
+  "query": {
+   "start-index": 0,
+   "search-terms": null
+  }
+ }
+}
